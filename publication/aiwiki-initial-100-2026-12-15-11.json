@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-11",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 26,
+  "articleCount": 1,
+  "remainingAtCommit": 73,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing inventory reorder suggestions with AI",
+      "category": "Industries",
+      "slug": "Reviewing-inventory-reorder-suggestions-with-AI",
+      "path": "wiki/Reviewing-inventory-reorder-suggestions-with-AI.md",
+      "wordCount": 3017,
+      "published": "2026-12-15",
+      "subject": "Retail inventory planning",
+      "description": "Calculate reorder points, check dated stock availability and review purchasing suggestions before approval.",
+      "topicId": "aiw-reviewing-inventory-reorder-suggestions-with-ai",
+      "sources": [
+        "https://docs.oracle.com/cd/A60725_05/html/comnls/us/inv/roplan.htm",
+        "https://learn.microsoft.com/en-ca/dynamics365/business-central/design-details-handling-reordering-policies"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
