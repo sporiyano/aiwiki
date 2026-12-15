@@ -34,8 +34,15 @@
       "subject": "Prompt structure and validation",
       "description": "Define task, source facts, constraints and output format.\nBuild a reusable prompt with a worked example.\nValidate results and maintain a tested version.",
       "path": "wiki/Writing-a-reusable-task-prompt.md",
-      "wordCount": 387,
-      "topicId": "aiw-writing-a-reusable-task-prompt"
+      "wordCount": 3004,
+      "topicId": "aiw-writing-a-reusable-task-prompt",
+      "originalWordCount": 387,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Security",
