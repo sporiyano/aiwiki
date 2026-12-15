@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-20",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 35,
+  "articleCount": 1,
+  "remainingAtCommit": 64,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Validating structured AI output before import",
+      "category": "Automation",
+      "slug": "Validating-structured-AI-output-before-import",
+      "path": "wiki/Validating-structured-AI-output-before-import.md",
+      "wordCount": 3014,
+      "published": "2026-12-15",
+      "subject": "Structured data validation",
+      "description": "Validate schemas, business meaning and provenance before importing model-extracted records.",
+      "topicId": "aiw-validating-structured-ai-output-before-import",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/structured-output",
+        "https://json-schema.org/understanding-json-schema/reference/object"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

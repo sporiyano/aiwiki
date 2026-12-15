@@ -66,6 +66,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
 
+- [Validating structured AI output before import](Validating-structured-AI-output-before-import.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)

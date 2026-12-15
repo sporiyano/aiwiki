@@ -36,3 +36,4 @@
 - [Business Intelligence: Testing hybrid search for a business knowledge base](Testing-hybrid-search-for-a-business-knowledge-base.md)
 - [Graphics: Checking accessible PDFs produced from AI drafts](Checking-accessible-PDFs-produced-from-AI-drafts.md)
 - [Finance: Estimating token usage for an AI workflow](Estimating-token-usage-for-an-AI-workflow.md)
+- [Automation: Validating structured AI output before import](Validating-structured-AI-output-before-import.md)
