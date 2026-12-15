@@ -76,6 +76,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Coding open-ended customer feedback with AI](Coding-open-ended-customer-feedback-with-AI.md)
 
+- [Inspecting data quality in Power Query](Inspecting-data-quality-in-Power-Query.md)
+
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)

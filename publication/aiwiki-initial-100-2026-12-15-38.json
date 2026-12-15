@@ -1,0 +1,28 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-38",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 53,
+  "articleCount": 1,
+  "remainingAtCommit": 46,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Inspecting data quality in Power Query",
+      "category": "Business Intelligence",
+      "slug": "Inspecting-data-quality-in-Power-Query",
+      "path": "wiki/Inspecting-data-quality-in-Power-Query.md",
+      "wordCount": 3007,
+      "published": "2026-12-15",
+      "subject": "Power Query data profiling",
+      "description": "Profile imported data and investigate errors.\nReconcile rows and test transformations.\nDocument refresh and release checks.",
+      "topicId": "aiw-inspecting-data-quality-in-power-query",
+      "sources": [
+        "https://learn.microsoft.com/en-us/power-query/data-profiling-tools",
+        "https://learn.microsoft.com/en-us/power-query/dealing-with-errors",
+        "https://learn.microsoft.com/en-us/power-query/common-issues"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
