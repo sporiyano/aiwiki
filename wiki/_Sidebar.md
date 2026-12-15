@@ -32,3 +32,4 @@
 - [Security: Checking document permissions in AI search](Checking-document-permissions-in-AI-search.md)
 - [Automation: Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
 - [Working with AI: Reviewing AI translations for customer instructions](Reviewing-AI-translations-for-customer-instructions.md)
+- [Audio and Video: Reviewing automatic captions for business videos](Reviewing-automatic-captions-for-business-videos.md)
