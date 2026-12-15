@@ -64,3 +64,4 @@
 - [Administration: Reviewing document versions before approving AI edits](Reviewing-document-versions-before-approving-AI-edits.md)
 - [Graphics: Reviewing AI-written alternative text for images](Reviewing-AI-written-alternative-text-for-images.md)
 - [Audio and Video: Reviewing automatic captions for training videos](Reviewing-automatic-captions-for-training-videos.md)
+- [AI Tools: Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)

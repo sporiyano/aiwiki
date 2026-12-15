@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-48",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 63,
+  "articleCount": 1,
+  "remainingAtCommit": 36,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Sizing memory for a local language model",
+      "category": "AI Tools",
+      "slug": "Sizing-memory-for-a-local-language-model",
+      "path": "wiki/Sizing-memory-for-a-local-language-model.md",
+      "wordCount": 3012,
+      "published": "2026-12-15",
+      "subject": "Local model memory sizing",
+      "description": "Estimate weights and attention cache memory.\nMeasure context and concurrency requirements.\nDocument tested operating limits.",
+      "topicId": "aiw-sizing-memory-for-a-local-language-model",
+      "sources": [
+        "https://huggingface.co/docs/transformers/quantization/overview",
+        "https://huggingface.co/docs/transformers/kv_cache"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

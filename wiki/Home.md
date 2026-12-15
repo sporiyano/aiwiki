@@ -110,6 +110,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Testing sampling settings in text generation](Testing-sampling-settings-in-text-generation.md)
 
+- [Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)
+
 ## Social Media
 
 - [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
