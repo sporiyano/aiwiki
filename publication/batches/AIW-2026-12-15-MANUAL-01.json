@@ -78,8 +78,15 @@
       "subject": "AI-assisted sales communication",
       "description": "Prepare approved sales facts and draft a follow-up.\nSeparate customer commitments from pending decisions.\nCheck promises, consent and factual details before sending.",
       "path": "wiki/Drafting-sales-follow-ups-with-AI.md",
-      "wordCount": 349,
-      "topicId": "aiw-drafting-sales-follow-ups-with-ai"
+      "wordCount": 3059,
+      "topicId": "aiw-drafting-sales-follow-ups-with-ai",
+      "originalWordCount": 349,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Customer Service",
