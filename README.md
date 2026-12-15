@@ -93,8 +93,6 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Subject | Planned scope |
 | --- | --- |
-| AI Tools | Select and compare assistants, features and subscriptions. |
-| Social Media | Plan content, prepare posts and evaluate engagement. |
 | HR | Support routine staffing, onboarding and training with appropriate safeguards. |
 | Growth | Evaluate opportunities and test improvements to business operations. |
 | Graphics | Create and edit visual assets for business communications. |
@@ -103,7 +101,6 @@ The categories below describe the library's scope. Links lead to articles alread
 | Industries | Apply AI to the needs of specific business sectors. |
 | Prompts | Find reusable instructions organized by business activity. |
 | Templates | Adapt worksheets, checklists and repeatable procedures. |
-| Troubleshooting | Diagnose inaccurate, incomplete or inconsistent AI responses. |
 | Glossary | Look up unfamiliar AI and business technology terms. |
 
 The remaining subjects listed above await their first published entries in the current index. They will receive article links as material becomes available.
