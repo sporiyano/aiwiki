@@ -11,9 +11,16 @@
       "category": "Growth",
       "slug": "Calculating-break-even-sales-for-an-AI-business-idea",
       "path": "wiki/Calculating-break-even-sales-for-an-AI-business-idea.md",
-      "count": 643,
+      "count": 3008,
       "subject": "Business viability and scenario analysis",
-      "desc": "Explains fixed costs, variable costs, and contribution per sale.\nBuilds a spreadsheet scenario using an AI assistant for planning.\nChecks break-even estimates against actual costs and capacity."
+      "desc": "Explains fixed costs, variable costs, and contribution per sale.\nBuilds a spreadsheet scenario using an AI assistant for planning.\nChecks break-even estimates against actual costs and capacity.",
+      "originalWordCount": 643,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "title": "Writing accessible image descriptions with an AI assistant",
