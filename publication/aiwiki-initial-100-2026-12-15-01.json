@@ -27,9 +27,16 @@
       "category": "Social Media",
       "slug": "Using-AI-to-respond-to-real-customer-reviews",
       "path": "wiki/Using-AI-to-respond-to-real-customer-reviews.md",
-      "count": 675,
+      "count": 3018,
       "subject": "Review-response workflow and testimonial integrity",
-      "desc": "Separates business replies from consumer reviews and testimonials.\nExplains a safe response workflow with a sample customer complaint.\nCovers U.S. FTC requirements and a human approval checklist."
+      "desc": "Separates business replies from consumer reviews and testimonials.\nExplains a safe response workflow with a sample customer complaint.\nCovers U.S. FTC requirements and a human approval checklist.",
+      "originalWordCount": 675,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "title": "Checking factual claims in AI drafts against original sources",
