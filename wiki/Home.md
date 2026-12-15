@@ -20,6 +20,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
 
+- [Reading Google Business Profile performance reports](Reading-Google-Business-Profile-performance-reports.md)
+
 ## Sales
 
 - [Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)

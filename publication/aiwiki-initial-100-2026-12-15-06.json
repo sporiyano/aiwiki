@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-06",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 21,
+  "articleCount": 1,
+  "remainingAtCommit": 78,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reading Google Business Profile performance reports",
+      "category": "Marketing",
+      "slug": "Reading-Google-Business-Profile-performance-reports",
+      "path": "wiki/Reading-Google-Business-Profile-performance-reports.md",
+      "wordCount": 3057,
+      "published": "2026-12-15",
+      "subject": "Local marketing measurement",
+      "description": "Interpret profile views and interactions, compare reporting periods, and investigate changes using operational records.",
+      "topicId": "aiw-reading-google-business-profile-performance-reports",
+      "sources": [
+        "https://support.google.com/business/answer/9918094"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
