@@ -107,8 +107,16 @@
       "subject": "Human oversight and automation boundaries",
       "description": "Distinguish draft generation from external actions.\nDefine approval conditions and restrict permissions.\nTest rejected and uncertain cases before enabling automation.",
       "path": "wiki/Approval-gates-for-AI-workflows.md",
-      "wordCount": 375,
-      "topicId": "aiw-approval-gates-for-ai-workflows"
+      "wordCount": 3083,
+      "topicId": "aiw-approval-gates-for-ai-workflows",
+      "originalWordCount": 375,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "source": "https://doi.org/10.6028/NIST.AI.600-1",
+        "publicWikiRendering": "not verified"
+      }
     }
   ]
 }
