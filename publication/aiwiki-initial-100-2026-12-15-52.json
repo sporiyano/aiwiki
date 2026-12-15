@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-52",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 67,
+  "articleCount": 1,
+  "remainingAtCommit": 32,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Preparing de-identified examples for AI evaluation",
+      "category": "Security",
+      "slug": "Preparing-de-identified-examples-for-AI-evaluation",
+      "path": "wiki/Preparing-de-identified-examples-for-AI-evaluation.md",
+      "wordCount": 3008,
+      "published": "2026-12-15",
+      "subject": "Evaluation data privacy",
+      "description": "Minimize identifying details in test examples.\nReview linkage and residual disclosure risk.\nApprove the exact transfer package.",
+      "topicId": "aiw-preparing-de-identified-examples-for-ai-evaluation",
+      "sources": [
+        "https://csrc.nist.gov/pubs/sp/800/188/final"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

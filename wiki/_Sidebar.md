@@ -68,3 +68,4 @@
 - [Marketing: Testing AI-written marketing variants](Testing-AI-written-marketing-variants.md)
 - [Customer Service: Reviewing AI translations of customer instructions](Reviewing-AI-translations-of-customer-instructions.md)
 - [AI Tools: Reviewing model licenses before business deployment](Reviewing-model-licenses-before-business-deployment.md)
+- [Security: Preparing de-identified examples for AI evaluation](Preparing-de-identified-examples-for-AI-evaluation.md)

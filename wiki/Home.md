@@ -28,6 +28,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing row-level access in Power BI](Reviewing-row-level-access-in-Power-BI.md)
 
+- [Preparing de-identified examples for AI evaluation](Preparing-de-identified-examples-for-AI-evaluation.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
