@@ -41,3 +41,15 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
+
+## AI Tools
+
+- [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
+
+## Social Media
+
+- [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
+
+## Troubleshooting
+
+- [Checking factual claims in AI drafts against original sources](Checking-factual-claims-in-AI-drafts.md)

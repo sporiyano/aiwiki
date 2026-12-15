@@ -1,0 +1,37 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-01",
+  "requestedTotal": 100,
+  "baseline": 10,
+  "articleCount": 3,
+  "remainingAtCommit": 87,
+  "review": "Primary source and prose review performed; browser rendering and independent human review not tested.",
+  "articles": [
+    {
+      "title": "Auditing data controls before using an AI account for business",
+      "category": "AI Tools",
+      "slug": "Auditing-AI-account-data-controls",
+      "path": "wiki/Auditing-AI-account-data-controls.md",
+      "count": 598,
+      "subject": "AI account privacy settings and vendor assessment",
+      "desc": "Distinguishes training, retention, and access controls.\nProvides a documented ChatGPT settings check and a vendor-neutral audit procedure.\nUses an illustrative account register to identify unresolved privacy risks."
+    },
+    {
+      "title": "Using AI to respond to real customer reviews without inventing testimonials",
+      "category": "Social Media",
+      "slug": "Using-AI-to-respond-to-real-customer-reviews",
+      "path": "wiki/Using-AI-to-respond-to-real-customer-reviews.md",
+      "count": 675,
+      "subject": "Review-response workflow and testimonial integrity",
+      "desc": "Separates business replies from consumer reviews and testimonials.\nExplains a safe response workflow with a sample customer complaint.\nCovers U.S. FTC requirements and a human approval checklist."
+    },
+    {
+      "title": "Checking factual claims in AI drafts against original sources",
+      "category": "Troubleshooting",
+      "slug": "Checking-factual-claims-in-AI-drafts",
+      "path": "wiki/Checking-factual-claims-in-AI-drafts.md",
+      "count": 658,
+      "subject": "Claim-by-claim fact verification",
+      "desc": "Explains why polished AI prose can contain false information.\nDemonstrates a claim ledger and verification procedure for business documents.\nDefines review outcomes and a stop condition for unsupported claims."
+    }
+  ]
+}

@@ -81,6 +81,14 @@ The categories below describe the library's scope. Links lead to articles alread
 | Security | Decide what information may be shared with an AI service and reduce confidentiality risks. | [Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automation | Design repeatable processes with controls, review checkpoints and human approval. | [Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md) |
 
+### More practical articles
+
+| Category | Subject | Available articles |
+| --- | --- | --- |
+| AI Tools | AI account privacy settings and vendor assessment. | [Auditing data controls before using an AI account for business](wiki/Auditing-AI-account-data-controls.md) |
+| Social Media | Review-response workflow and testimonial integrity. | [Using AI to respond to real customer reviews without inventing testimonials](wiki/Using-AI-to-respond-to-real-customer-reviews.md) |
+| Troubleshooting | Claim-by-claim fact verification. | [Checking factual claims in AI drafts against original sources](wiki/Checking-factual-claims-in-AI-drafts.md) |
+
 ### Additional subjects in development
 
 | Subject | Planned scope |
@@ -98,7 +106,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | Troubleshooting | Diagnose inaccurate, incomplete or inconsistent AI responses. |
 | Glossary | Look up unfamiliar AI and business technology terms. |
 
-These subjects do not yet have published entries in the current index. They will receive article links as material becomes available.
+The remaining subjects listed above await their first published entries in the current index. They will receive article links as material becomes available.
 
 ## Learning paths
 
