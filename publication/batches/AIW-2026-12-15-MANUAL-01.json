@@ -95,8 +95,15 @@
       "subject": "Policy-grounded customer service",
       "description": "Build a bounded source set for common customer questions.\nDraft answers that distinguish policy from exceptions.\nVerify policy citations and route uncertain cases to staff.",
       "path": "wiki/Drafting-customer-service-answers-from-policy.md",
-      "wordCount": 363,
-      "topicId": "aiw-drafting-customer-service-answers-from-policy"
+      "wordCount": 3006,
+      "topicId": "aiw-drafting-customer-service-answers-from-policy",
+      "originalWordCount": 363,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Administration",
