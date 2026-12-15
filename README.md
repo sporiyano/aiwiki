@@ -96,7 +96,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | Troubleshooting | Claim-by-claim fact verification. | [Checking factual claims in AI drafts against original sources](wiki/Checking-factual-claims-in-AI-drafts.md) |
 | Growth | Business viability and scenario analysis. |[Calculating break-even sales for an AI-assisted business idea](wiki/Calculating-break-even-sales-for-an-AI-business-idea.md) · [Comparing customer retention by acquisition cohort](wiki/Comparing-customer-retention-by-acquisition-cohort.md) |
 | Graphics | Image alternative text and accessibility. |[Writing accessible image descriptions with an AI assistant](wiki/Writing-accessible-image-descriptions-with-AI.md) · [Checking accessible PDFs produced from AI drafts](wiki/Checking-accessible-PDFs-produced-from-AI-drafts.md) · [Checking charts generated from business data](wiki/Checking-charts-generated-from-business-data.md) · [Reviewing AI-written alternative text for images](wiki/Reviewing-AI-written-alternative-text-for-images.md) |
-| HR | Accessible hiring and human oversight. | [Reviewing AI-assisted hiring tools for accessibility before use](wiki/Reviewing-AI-assisted-hiring-tools-for-accessibility.md) |
+| HR | Accessible hiring and human oversight. |[Reviewing AI-assisted hiring tools for accessibility before use](wiki/Reviewing-AI-assisted-hiring-tools-for-accessibility.md) · [Reviewing AI-drafted job descriptions](wiki/Reviewing-AI-drafted-job-descriptions.md) |
 | Templates | Creative asset provenance and rights tracking. | [Keeping a rights register for AI-assisted creative work](wiki/Keeping-a-rights-register-for-AI-assisted-creative-work.md) |
 
 ### Additional subjects in development

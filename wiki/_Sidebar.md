@@ -71,3 +71,4 @@
 - [Security: Preparing de-identified examples for AI evaluation](Preparing-de-identified-examples-for-AI-evaluation.md)
 - [Automation: Keeping an AI knowledge base aligned with policy versions](Keeping-an-AI-knowledge-base-aligned-with-policy-versions.md)
 - [Business Intelligence: Checking AI-assisted inventory reorder recommendations](Checking-AI-assisted-inventory-reorder-recommendations.md)
+- [HR: Reviewing AI-drafted job descriptions](Reviewing-AI-drafted-job-descriptions.md)

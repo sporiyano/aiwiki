@@ -154,6 +154,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing AI-assisted hiring tools for accessibility before use](Reviewing-AI-assisted-hiring-tools-for-accessibility.md)
 
+- [Reviewing AI-drafted job descriptions](Reviewing-AI-drafted-job-descriptions.md)
+
 ## Templates
 
 - [Keeping a rights register for AI-assisted creative work](Keeping-a-rights-register-for-AI-assisted-creative-work.md)

@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-55",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 70,
+  "articleCount": 1,
+  "remainingAtCommit": 29,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI-drafted job descriptions",
+      "category": "HR",
+      "slug": "Reviewing-AI-drafted-job-descriptions",
+      "path": "wiki/Reviewing-AI-drafted-job-descriptions.md",
+      "wordCount": 3013,
+      "published": "2026-12-15",
+      "subject": "Job description review",
+      "description": "Ground duties and qualifications in role evidence.\nReview language and approval boundaries with HR.\nVerify the published posting and application path.",
+      "topicId": "aiw-reviewing-ai-drafted-job-descriptions",
+      "sources": [
+        "https://www.eeoc.gov/prohibited-employment-policiespractices"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
