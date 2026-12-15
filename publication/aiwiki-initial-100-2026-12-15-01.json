@@ -11,9 +11,16 @@
       "category": "AI Tools",
       "slug": "Auditing-AI-account-data-controls",
       "path": "wiki/Auditing-AI-account-data-controls.md",
-      "count": 598,
+      "count": 3001,
       "subject": "AI account privacy settings and vendor assessment",
-      "desc": "Distinguishes training, retention, and access controls.\nProvides a documented ChatGPT settings check and a vendor-neutral audit procedure.\nUses an illustrative account register to identify unresolved privacy risks."
+      "desc": "Distinguishes training, retention, and access controls.\nProvides a documented ChatGPT settings check and a vendor-neutral audit procedure.\nUses an illustrative account register to identify unresolved privacy risks.",
+      "originalWordCount": 598,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "title": "Using AI to respond to real customer reviews without inventing testimonials",
