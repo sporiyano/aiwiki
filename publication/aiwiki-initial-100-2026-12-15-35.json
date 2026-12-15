@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-35",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 50,
+  "articleCount": 1,
+  "remainingAtCommit": 49,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Testing sampling settings in text generation",
+      "category": "AI Tools",
+      "slug": "Testing-sampling-settings-in-text-generation",
+      "path": "wiki/Testing-sampling-settings-in-text-generation.md",
+      "wordCount": 3067,
+      "published": "2026-12-15",
+      "subject": "Generation parameters",
+      "description": "Explain temperature, top-P, top-K and seeds with examples.\nCompare repeated outputs against task-specific requirements.\nRecord effective settings, limitations and release decisions.",
+      "topicId": "aiw-testing-sampling-settings-in-text-generation",
+      "sources": [
+        "https://docs.cloud.google.com/gemini/platform/models/prompts/adjust-parameter-values"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

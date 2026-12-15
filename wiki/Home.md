@@ -88,6 +88,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Comparing AI assistants with a blinded review](Comparing-AI-assistants-with-a-blinded-review.md)
 
+- [Testing sampling settings in text generation](Testing-sampling-settings-in-text-generation.md)
+
 ## Social Media
 
 - [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
