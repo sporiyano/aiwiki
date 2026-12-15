@@ -48,5 +48,3 @@ Record the time spent preparing exceptions and the number of missed or incorrect
 ## References
 
 Federal Trade Commission. (2026, May). *Run a small business? Pay your bills, not scammers*. https://consumer.ftc.gov/consumer-alerts/2026/05/run-small-business-pay-your-bills-not-scammers
-
-Federal Trade Commission. (n.d.). *Cybersecurity for small business*. https://www.ftc.gov/business-guidance/small-businesses/cybersecurity
