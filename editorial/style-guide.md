@@ -26,3 +26,6 @@ Record category, article type, status, last reviewed date and relevant product v
 
 ## No metacommentary (mandatory)
 Published articles must never contain metacommentary: remarks about the writing process, article structure, author intentions, AI authorship or what the text is about to explain. Begin with substantive information and proceed directly to the subject. Do not use phrases such as “In this article,” “This guide will explore,” “As discussed above,” “It is worth noting,” “Let us examine,” “To summarize,” or “By the end of this article.” Avoid editorial asides, rhetorical signposting, self-referential language, process narration, and boilerplate introductions or conclusions. Use descriptive headings, factual transitions, direct instructions and substantive conclusions instead. Necessary factual scope limits, safety warnings, source attribution, and labels for illustrative or AI-generated assets remain mandatory; these are not metacommentary. Quoted material must remain accurate. Keep editorial notes and production instructions out of published article bodies.
+
+## Mandatory prose quality standard
+Every article and revision must satisfy the [prose quality standard](prose-quality-standard.md). Any unresolved defect blocks publication. This supplements all existing content, visual and APA requirements.
