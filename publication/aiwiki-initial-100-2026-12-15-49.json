@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-49",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 64,
+  "articleCount": 1,
+  "remainingAtCommit": 35,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Testing AI-written marketing variants",
+      "category": "Marketing",
+      "slug": "Testing-AI-written-marketing-variants",
+      "path": "wiki/Testing-AI-written-marketing-variants.md",
+      "wordCount": 3013,
+      "published": "2026-12-15",
+      "subject": "Controlled copy experiments",
+      "description": "Design a fair comparison of draft variants.\nValidate assignment and registration measures.\nInterpret uncertainty and record the decision.",
+      "topicId": "aiw-testing-ai-written-marketing-variants",
+      "sources": [
+        "https://www.itl.nist.gov/div898/handbook/prc/section3/prc33.htm",
+        "https://developers.google.com/analytics/devguides/collection/ga4/events"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

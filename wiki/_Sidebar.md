@@ -65,3 +65,4 @@
 - [Graphics: Reviewing AI-written alternative text for images](Reviewing-AI-written-alternative-text-for-images.md)
 - [Audio and Video: Reviewing automatic captions for training videos](Reviewing-automatic-captions-for-training-videos.md)
 - [AI Tools: Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)
+- [Marketing: Testing AI-written marketing variants](Testing-AI-written-marketing-variants.md)

@@ -38,6 +38,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Tracking campaign links with Google Analytics](Tracking-campaign-links-with-Google-Analytics.md)
 
+- [Testing AI-written marketing variants](Testing-AI-written-marketing-variants.md)
+
 ## Sales
 
 - [Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
