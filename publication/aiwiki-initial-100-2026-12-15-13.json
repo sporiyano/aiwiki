@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-13",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 28,
+  "articleCount": 1,
+  "remainingAtCommit": 71,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking document permissions in AI search",
+      "category": "Security",
+      "slug": "Checking-document-permissions-in-AI-search",
+      "path": "wiki/Checking-document-permissions-in-AI-search.md",
+      "wordCount": 3008,
+      "published": "2026-12-15",
+      "subject": "Retrieval authorization",
+      "description": "Trace permission enforcement through indexing, retrieval and caches, and test access with fictional documents.",
+      "topicId": "aiw-checking-document-permissions-in-ai-search",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search",
+        "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

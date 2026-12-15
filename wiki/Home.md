@@ -18,6 +18,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Handling suspicious email reports in Microsoft 365](Handling-suspicious-email-reports-in-Microsoft-365.md)
 
+- [Checking document permissions in AI search](Checking-document-permissions-in-AI-search.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
