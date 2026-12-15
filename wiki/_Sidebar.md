@@ -20,3 +20,4 @@
 - [Templates: Keeping a rights register for AI-assisted creative work](Keeping-a-rights-register-for-AI-assisted-creative-work.md)
 - [Audio and Video: Preparing a product demonstration script with an AI assistant](Preparing-a-product-demonstration-script-with-AI.md)
 - [E-commerce: Drafting accurate online product descriptions with AI](Drafting-accurate-online-product-descriptions-with-AI.md)
+- [Business Intelligence: Validating spreadsheet entries before using them in AI summaries](Validating-spreadsheet-entries-before-AI-summaries.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-04",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 19,
+  "articleCount": 1,
+  "remainingAtCommit": 80,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Validating spreadsheet entries before using them in AI summaries",
+      "category": "Business Intelligence",
+      "slug": "Validating-spreadsheet-entries-before-AI-summaries",
+      "path": "wiki/Validating-spreadsheet-entries-before-AI-summaries.md",
+      "wordCount": 3063,
+      "published": "2026-12-15",
+      "subject": "Spreadsheet validation and verified reporting",
+      "description": "Define status fields and test entry rules.\nReconcile spreadsheet values with source records.\nPrepare verified counts for AI-assisted summaries.",
+      "topicId": "aiw-validating-spreadsheet-entries-before-ai-summaries",
+      "sources": [
+        "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+        "https://support.google.com/docs/answer/186103"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

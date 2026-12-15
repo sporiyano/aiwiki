@@ -72,7 +72,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | --- | --- | --- |
 | Administration | Organize everyday office work, assign responsibilities and track follow-up. | [Turning meeting notes into an accountable action register](wiki/Turning-meeting-notes-into-action-items.md) |
 | Finance | Review financial information and identify discrepancies without delegating payment authority. | [Using AI to organize invoice exceptions without authorizing payments](wiki/Checking-invoice-exceptions-with-AI.md) |
-| Business Intelligence | Interpret business data, check calculations and turn records into useful reports. | [Checking AI-assisted weekly sales summaries against spreadsheet totals](wiki/Checking-weekly-sales-summaries.md) |
+| Business Intelligence | Interpret business data, check calculations and turn records into useful reports. |[Checking AI-assisted weekly sales summaries against spreadsheet totals](wiki/Checking-weekly-sales-summaries.md) · [Validating spreadsheet entries before using them in AI summaries](wiki/Validating-spreadsheet-entries-before-AI-summaries.md) |
 
 ### Safe and reliable business automation
 
