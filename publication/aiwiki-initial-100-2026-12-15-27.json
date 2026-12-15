@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-27",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 42,
+  "articleCount": 1,
+  "remainingAtCommit": 57,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing synthetic narration for technical training",
+      "category": "Audio and Video",
+      "slug": "Reviewing-synthetic-narration-for-technical-training",
+      "path": "wiki/Reviewing-synthetic-narration-for-technical-training.md",
+      "wordCount": 3037,
+      "published": "2026-12-15",
+      "subject": "Text-to-speech quality",
+      "description": "Prepare approved scripts and test pronunciation with the selected voice.\nReview timing, identifiers and voice authorization.\nVerify distributed lessons and maintain a pronunciation record.",
+      "topicId": "aiw-reviewing-synthetic-narration-for-technical-training",
+      "sources": [
+        "https://cloud.google.com/text-to-speech/docs/ssml",
+        "https://cloud.google.com/text-to-speech/docs/basics"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
