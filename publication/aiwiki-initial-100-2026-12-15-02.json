@@ -45,9 +45,16 @@
       "category": "Templates",
       "slug": "Keeping-a-rights-register-for-AI-assisted-creative-work",
       "path": "wiki/Keeping-a-rights-register-for-AI-assisted-creative-work.md",
-      "count": 651,
+      "count": 3001,
       "subject": "Creative asset provenance and rights tracking",
-      "desc": "Distinguishes ownership claims from permissions to use material.\nProvides a reusable register for AI-assisted designs and marketing assets.\nExplains documentation and approval before publication."
+      "desc": "Distinguishes ownership claims from permissions to use material.\nProvides a reusable register for AI-assisted designs and marketing assets.\nExplains documentation and approval before publication.",
+      "originalWordCount": 651,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     }
   ]
 }
