@@ -17,8 +17,15 @@
       "subject": "AI pilot selection and measurement",
       "description": "Select a low-risk task with a measurable baseline.\nDesign a controlled trial and check its results.\nDecide whether the workflow saves enough time to justify adoption.",
       "path": "wiki/Choose-your-first-AI-business-pilot.md",
-      "wordCount": 438,
-      "topicId": "aiw-choose-your-first-ai-business-pilot"
+      "wordCount": 3040,
+      "topicId": "aiw-choose-your-first-ai-business-pilot",
+      "originalWordCount": 438,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Working with AI",
