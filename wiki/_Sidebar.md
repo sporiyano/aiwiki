@@ -23,3 +23,4 @@
 - [Business Intelligence: Validating spreadsheet entries before using them in AI summaries](Validating-spreadsheet-entries-before-AI-summaries.md)
 - [Security: Using fictional customer records to test AI workflows](Using-fictional-customer-records-to-test-AI-workflows.md)
 - [Marketing: Reading Google Business Profile performance reports](Reading-Google-Business-Profile-performance-reports.md)
+- [Productivity: Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-07",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 22,
+  "articleCount": 1,
+  "remainingAtCommit": 77,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI meeting recaps in Microsoft Teams",
+      "category": "Productivity",
+      "slug": "Reviewing-AI-meeting-recaps-in-Microsoft-Teams",
+      "path": "wiki/Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md",
+      "wordCount": 3152,
+      "published": "2026-12-15",
+      "subject": "Meeting recap verification",
+      "description": "Check generated meeting decisions and assignments against authorized evidence, with access and correction procedures.",
+      "topicId": "aiw-reviewing-ai-meeting-recaps-in-microsoft-teams",
+      "sources": [
+        "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-without-saving-transcripts",
+        "https://learn.microsoft.com/en-us/microsoftteams/privacy/intelligent-recap"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
