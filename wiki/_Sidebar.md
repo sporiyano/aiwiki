@@ -66,3 +66,4 @@
 - [Audio and Video: Reviewing automatic captions for training videos](Reviewing-automatic-captions-for-training-videos.md)
 - [AI Tools: Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)
 - [Marketing: Testing AI-written marketing variants](Testing-AI-written-marketing-variants.md)
+- [Customer Service: Reviewing AI translations of customer instructions](Reviewing-AI-translations-of-customer-instructions.md)

@@ -52,6 +52,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Evaluating AI routing for incoming support tickets](Evaluating-AI-routing-for-incoming-support-tickets.md)
 
+- [Reviewing AI translations of customer instructions](Reviewing-AI-translations-of-customer-instructions.md)
+
 ## Administration
 
 - [Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)

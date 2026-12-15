@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-50",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 65,
+  "articleCount": 1,
+  "remainingAtCommit": 34,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI translations of customer instructions",
+      "category": "Customer Service",
+      "slug": "Reviewing-AI-translations-of-customer-instructions",
+      "path": "wiki/Reviewing-AI-translations-of-customer-instructions.md",
+      "wordCount": 3025,
+      "published": "2026-12-15",
+      "subject": "Translation quality review",
+      "description": "Check translations against approved policy.\nVerify terminology, placeholders and links.\nTest localized workflows before release.",
+      "topicId": "aiw-reviewing-ai-translations-of-customer-instructions",
+      "sources": [
+        "https://docs.cloud.google.com/translate/docs/translate-text",
+        "https://www.w3.org/International/its20/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
