@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-18",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 33,
+  "articleCount": 1,
+  "remainingAtCommit": 66,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking accessible PDFs produced from AI drafts",
+      "category": "Graphics",
+      "slug": "Checking-accessible-PDFs-produced-from-AI-drafts",
+      "path": "wiki/Checking-accessible-PDFs-produced-from-AI-drafts.md",
+      "wordCount": 3003,
+      "published": "2026-12-15",
+      "subject": "Document accessibility",
+      "description": "Inspect PDF structure, reading order, forms and alternatives before releasing AI-assisted documents.",
+      "topicId": "aiw-checking-accessible-pdfs-produced-from-ai-drafts",
+      "sources": [
+        "https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/create-and-check-accessible-pdfs/create-verify-pdf-accessibility.html",
+        "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

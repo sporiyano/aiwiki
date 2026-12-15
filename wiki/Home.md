@@ -86,6 +86,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Writing accessible image descriptions with an AI assistant](Writing-accessible-image-descriptions-with-AI.md)
 
+- [Checking accessible PDFs produced from AI drafts](Checking-accessible-PDFs-produced-from-AI-drafts.md)
+
 ## HR
 
 - [Reviewing AI-assisted hiring tools for accessibility before use](Reviewing-AI-assisted-hiring-tools-for-accessibility.md)
