@@ -73,3 +73,7 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Audio and Video
 
 - [Preparing a product demonstration script with an AI assistant](Preparing-a-product-demonstration-script-with-AI.md)
+
+## E-commerce
+
+- [Drafting accurate online product descriptions with AI](Drafting-accurate-online-product-descriptions-with-AI.md)

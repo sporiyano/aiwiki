@@ -2,8 +2,8 @@
   "batch": "aiwiki-initial-100-2026-12-15-03",
   "requestedTotal": 100,
   "baseline": 17,
-  "articleCount": 1,
-  "remainingAtCommit": 82,
+  "articleCount": 2,
+  "remainingAtCommit": 81,
   "review": "Source documentation and prose reviewed. No hands-on product or public wiki rendering test performed.",
   "articles": [
     {
@@ -18,6 +18,20 @@
       "sources": [
         "https://www.w3.org/WAI/media/av/captions/",
         "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+      ]
+    },
+    {
+      "title": "Drafting accurate online product descriptions with AI",
+      "category": "E-commerce",
+      "slug": "Drafting-accurate-online-product-descriptions-with-AI",
+      "path": "wiki/Drafting-accurate-online-product-descriptions-with-AI.md",
+      "wordCount": 3008,
+      "published": "2026-12-15",
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+      "subject": "Product catalog descriptions and variant verification",
+      "sources": [
+        "https://support.google.com/merchants/answer/7052112",
+        "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
       ]
     }
   ]
