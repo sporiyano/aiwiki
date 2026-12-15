@@ -53,3 +53,19 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Troubleshooting
 
 - [Checking factual claims in AI drafts against original sources](Checking-factual-claims-in-AI-drafts.md)
+
+## Growth
+
+- [Calculating break-even sales for an AI-assisted business idea](Calculating-break-even-sales-for-an-AI-business-idea.md)
+
+## Graphics
+
+- [Writing accessible image descriptions with an AI assistant](Writing-accessible-image-descriptions-with-AI.md)
+
+## HR
+
+- [Reviewing AI-assisted hiring tools for accessibility before use](Reviewing-AI-assisted-hiring-tools-for-accessibility.md)
+
+## Templates
+
+- [Keeping a rights register for AI-assisted creative work](Keeping-a-rights-register-for-AI-assisted-creative-work.md)

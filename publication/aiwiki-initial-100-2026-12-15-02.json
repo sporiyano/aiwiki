@@ -1,0 +1,46 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-02",
+  "requestedTotal": 100,
+  "baseline": 13,
+  "articleCount": 4,
+  "remainingAtCommit": 83,
+  "review": "Source and prose review performed; browser rendering and independent human review not tested.",
+  "articles": [
+    {
+      "title": "Calculating break-even sales for an AI-assisted business idea",
+      "category": "Growth",
+      "slug": "Calculating-break-even-sales-for-an-AI-business-idea",
+      "path": "wiki/Calculating-break-even-sales-for-an-AI-business-idea.md",
+      "count": 643,
+      "subject": "Business viability and scenario analysis",
+      "desc": "Explains fixed costs, variable costs, and contribution per sale.\nBuilds a spreadsheet scenario using an AI assistant for planning.\nChecks break-even estimates against actual costs and capacity."
+    },
+    {
+      "title": "Writing accessible image descriptions with an AI assistant",
+      "category": "Graphics",
+      "slug": "Writing-accessible-image-descriptions-with-AI",
+      "path": "wiki/Writing-accessible-image-descriptions-with-AI.md",
+      "count": 670,
+      "subject": "Image alternative text and accessibility",
+      "desc": "Explains how image purpose determines suitable alternative text.\nProvides a workflow for drafting and checking image descriptions.\nIncludes product, decorative, functional, and chart examples."
+    },
+    {
+      "title": "Reviewing AI-assisted hiring tools for accessibility before use",
+      "category": "HR",
+      "slug": "Reviewing-AI-assisted-hiring-tools-for-accessibility",
+      "path": "wiki/Reviewing-AI-assisted-hiring-tools-for-accessibility.md",
+      "count": 671,
+      "subject": "Accessible hiring and human oversight",
+      "desc": "Explains how AI assessments can exclude qualified applicants.\nProvides a predeployment checklist using fictional test candidates.\nDescribes accommodation channels and limits on automated decisions."
+    },
+    {
+      "title": "Keeping a rights register for AI-assisted creative work",
+      "category": "Templates",
+      "slug": "Keeping-a-rights-register-for-AI-assisted-creative-work",
+      "path": "wiki/Keeping-a-rights-register-for-AI-assisted-creative-work.md",
+      "count": 651,
+      "subject": "Creative asset provenance and rights tracking",
+      "desc": "Distinguishes ownership claims from permissions to use material.\nProvides a reusable register for AI-assisted designs and marketing assets.\nExplains documentation and approval before publication."
+    }
+  ]
+}

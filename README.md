@@ -88,19 +88,19 @@ The categories below describe the library's scope. Links lead to articles alread
 | AI Tools | AI account privacy settings and vendor assessment. | [Auditing data controls before using an AI account for business](wiki/Auditing-AI-account-data-controls.md) |
 | Social Media | Review-response workflow and testimonial integrity. | [Using AI to respond to real customer reviews without inventing testimonials](wiki/Using-AI-to-respond-to-real-customer-reviews.md) |
 | Troubleshooting | Claim-by-claim fact verification. | [Checking factual claims in AI drafts against original sources](wiki/Checking-factual-claims-in-AI-drafts.md) |
+| Growth | Business viability and scenario analysis. | [Calculating break-even sales for an AI-assisted business idea](wiki/Calculating-break-even-sales-for-an-AI-business-idea.md) |
+| Graphics | Image alternative text and accessibility. | [Writing accessible image descriptions with an AI assistant](wiki/Writing-accessible-image-descriptions-with-AI.md) |
+| HR | Accessible hiring and human oversight. | [Reviewing AI-assisted hiring tools for accessibility before use](wiki/Reviewing-AI-assisted-hiring-tools-for-accessibility.md) |
+| Templates | Creative asset provenance and rights tracking. | [Keeping a rights register for AI-assisted creative work](wiki/Keeping-a-rights-register-for-AI-assisted-creative-work.md) |
 
 ### Additional subjects in development
 
 | Subject | Planned scope |
 | --- | --- |
-| HR | Support routine staffing, onboarding and training with appropriate safeguards. |
-| Growth | Evaluate opportunities and test improvements to business operations. |
-| Graphics | Create and edit visual assets for business communications. |
 | Audio and Video | Prepare scripts, recordings, demonstrations and instructional material. |
 | E-commerce | Improve product descriptions, catalog organization and online customer experiences. |
 | Industries | Apply AI to the needs of specific business sectors. |
 | Prompts | Find reusable instructions organized by business activity. |
-| Templates | Adapt worksheets, checklists and repeatable procedures. |
 | Glossary | Look up unfamiliar AI and business technology terms. |
 
 The remaining subjects listed above await their first published entries in the current index. They will receive article links as material becomes available.
