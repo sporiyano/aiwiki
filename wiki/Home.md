@@ -32,6 +32,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
+
 - [Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)
 
 ## Finance
@@ -84,6 +86,3 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Drafting accurate online product descriptions with AI](Drafting-accurate-online-product-descriptions-with-AI.md)
 
-## Productivity
-
-- [Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
