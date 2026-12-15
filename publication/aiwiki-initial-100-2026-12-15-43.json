@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-43",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 58,
+  "articleCount": 1,
+  "remainingAtCommit": 41,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Validating structured AI responses before importing records",
+      "category": "Automation",
+      "slug": "Validating-structured-AI-responses-before-importing-records",
+      "path": "wiki/Validating-structured-AI-responses-before-importing-records.md",
+      "wordCount": 3020,
+      "published": "2026-12-15",
+      "subject": "Structured output validation",
+      "description": "Define schemas and business acceptance rules.\nHandle incomplete responses and review content.\nTest imports and reconcile source records.",
+      "topicId": "aiw-validating-structured-ai-responses-before-importing-records",
+      "sources": [
+        "https://developers.openai.com/api/docs/guides/structured-outputs"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

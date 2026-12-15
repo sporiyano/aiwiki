@@ -96,6 +96,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing OCR results from scanned documents](Reviewing-OCR-results-from-scanned-documents.md)
 
+- [Validating structured AI responses before importing records](Validating-structured-AI-responses-before-importing-records.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
