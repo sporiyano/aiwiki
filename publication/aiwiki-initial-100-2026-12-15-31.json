@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-31",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 46,
+  "articleCount": 1,
+  "remainingAtCommit": 53,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Evaluating AI routing for incoming support tickets",
+      "category": "Customer Service",
+      "slug": "Evaluating-AI-routing-for-incoming-support-tickets",
+      "path": "wiki/Evaluating-AI-routing-for-incoming-support-tickets.md",
+      "wordCount": 3002,
+      "published": "2026-12-15",
+      "subject": "Ticket classification evaluation",
+      "description": "Define queue rules and prepare independently labeled test tickets.\nMeasure routing errors, coverage and escalation risks.\nVerify the integration and human fallback before release.",
+      "topicId": "aiw-evaluating-ai-routing-for-incoming-support-tickets",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/overview"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

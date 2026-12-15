@@ -64,7 +64,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | --- | --- | --- |
 | Marketing | Collect evidence about markets and competitors, and turn it into usable research. |[Using AI to organize small-business competitor research](wiki/Using-AI-for-competitor-research.md) · [Reading Google Business Profile performance reports](wiki/Reading-Google-Business-Profile-performance-reports.md) · [Tracking AI-assisted marketing links with UTM parameters](wiki/Tracking-AI-assisted-marketing-links-with-UTM-parameters.md) |
 | Sales | Prepare accurate customer communications using verified information. | [Drafting sales follow-ups from verified customer notes](wiki/Drafting-sales-follow-ups-with-AI.md) |
-| Customer Service | Draft consistent responses based on approved policies and escalate exceptions. | [Drafting customer service answers from approved policy documents](wiki/Drafting-customer-service-answers-from-policy.md) |
+| Customer Service | Draft consistent responses based on approved policies and escalate exceptions. |[Drafting customer service answers from approved policy documents](wiki/Drafting-customer-service-answers-from-policy.md) · [Evaluating AI routing for incoming support tickets](wiki/Evaluating-AI-routing-for-incoming-support-tickets.md) |
 
 ### Running the business
 

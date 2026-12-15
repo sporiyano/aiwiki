@@ -40,6 +40,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
 
+- [Evaluating AI routing for incoming support tickets](Evaluating-AI-routing-for-incoming-support-tickets.md)
+
 ## Administration
 
 - [Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
