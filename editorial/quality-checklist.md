@@ -14,3 +14,5 @@
 - [ ] Relevant security, privacy, copyright and human oversight addressed.
 - [ ] Internal/external links and asset paths resolve; no unpublished placeholders.
 - [ ] Article metadata and review date recorded; rendering and mobile accessibility checked before public release.
+
+- [ ] No metacommentary, self-reference, writing-process narration, rhetorical signposting, or boilerplate introductions/conclusions anywhere in the published article.
