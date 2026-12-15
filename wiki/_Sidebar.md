@@ -25,3 +25,4 @@
 - [Marketing: Reading Google Business Profile performance reports](Reading-Google-Business-Profile-performance-reports.md)
 - [Administration: Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
 - [Finance: Building a weekly cash flow forecast for an AI-assisted business](Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md)
+- [AI Tools: Comparing AI assistants with a blinded review](Comparing-AI-assistants-with-a-blinded-review.md)

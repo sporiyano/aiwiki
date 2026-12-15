@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-09",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 24,
+  "articleCount": 1,
+  "remainingAtCommit": 75,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Comparing AI assistants with a blinded review",
+      "category": "AI Tools",
+      "slug": "Comparing-AI-assistants-with-a-blinded-review",
+      "path": "wiki/Comparing-AI-assistants-with-a-blinded-review.md",
+      "wordCount": 3040,
+      "published": "2026-12-15",
+      "subject": "Comparative evaluation",
+      "description": "Prepare comparable cases, score responses without brand bias and document the limits of a tool comparison.",
+      "topicId": "aiw-comparing-ai-assistants-with-a-blinded-review",
+      "sources": [
+        "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+        "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

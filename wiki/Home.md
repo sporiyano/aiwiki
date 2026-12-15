@@ -56,6 +56,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
 
+- [Comparing AI assistants with a blinded review](Comparing-AI-assistants-with-a-blinded-review.md)
+
 ## Social Media
 
 - [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)

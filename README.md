@@ -88,7 +88,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | Administration | Meeting recap verification | [Reviewing AI meeting recaps in Microsoft Teams](wiki/Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md) |
 | E-commerce | Product descriptions, variants and catalog verification. | [Drafting accurate online product descriptions](wiki/Drafting-accurate-online-product-descriptions-with-AI.md) |
 | Audio and Video | Product demonstration scripts and accessible recordings. | [Preparing a product demonstration script](wiki/Preparing-a-product-demonstration-script-with-AI.md) |
-| AI Tools | AI account privacy settings and vendor assessment. | [Auditing data controls before using an AI account for business](wiki/Auditing-AI-account-data-controls.md) |
+| AI Tools | AI account privacy settings and vendor assessment. |[Auditing data controls before using an AI account for business](wiki/Auditing-AI-account-data-controls.md) · [Comparing AI assistants with a blinded review](wiki/Comparing-AI-assistants-with-a-blinded-review.md) |
 | Social Media | Review-response workflow and testimonial integrity. | [Using AI to respond to real customer reviews without inventing testimonials](wiki/Using-AI-to-respond-to-real-customer-reviews.md) |
 | Troubleshooting | Claim-by-claim fact verification. | [Checking factual claims in AI drafts against original sources](wiki/Checking-factual-claims-in-AI-drafts.md) |
 | Growth | Business viability and scenario analysis. | [Calculating break-even sales for an AI-assisted business idea](wiki/Calculating-break-even-sales-for-an-AI-business-idea.md) |
