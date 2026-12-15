@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-14",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 29,
+  "articleCount": 1,
+  "remainingAtCommit": 70,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Verifying webhook deliveries in AI workflows",
+      "category": "Automation",
+      "slug": "Verifying-webhook-deliveries-in-AI-workflows",
+      "path": "wiki/Verifying-webhook-deliveries-in-AI-workflows.md",
+      "wordCount": 3022,
+      "published": "2026-12-15",
+      "subject": "Event delivery and recovery",
+      "description": "Validate webhook events, prevent duplicate jobs and verify recovery before releasing generated drafts.",
+      "topicId": "aiw-verifying-webhook-deliveries-in-ai-workflows",
+      "sources": [
+        "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks",
+        "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

@@ -30,3 +30,4 @@
 - [Industries: Reviewing inventory reorder suggestions with AI](Reviewing-inventory-reorder-suggestions-with-AI.md)
 - [Security: Handling suspicious email reports in Microsoft 365](Handling-suspicious-email-reports-in-Microsoft-365.md)
 - [Security: Checking document permissions in AI search](Checking-document-permissions-in-AI-search.md)
+- [Automation: Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
