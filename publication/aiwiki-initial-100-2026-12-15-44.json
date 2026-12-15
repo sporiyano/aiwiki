@@ -1,0 +1,28 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-44",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 59,
+  "articleCount": 1,
+  "remainingAtCommit": 40,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Estimating the cost of an AI API workflow",
+      "category": "Finance",
+      "slug": "Estimating-the-cost-of-an-AI-API-workflow",
+      "path": "wiki/Estimating-the-cost-of-an-AI-API-workflow.md",
+      "wordCount": 3021,
+      "published": "2026-12-15",
+      "subject": "AI API cost estimation",
+      "description": "Measure tokens and workflow attempts.\nBuild a dated cost forecast.\nReconcile usage and billing.",
+      "topicId": "aiw-estimating-the-cost-of-an-ai-api-workflow",
+      "sources": [
+        "https://developers.openai.com/api/docs/pricing",
+        "https://developers.openai.com/api/docs/guides/prompt-caching",
+        "https://developers.openai.com/api/docs/guides/production-best-practices"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

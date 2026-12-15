@@ -68,6 +68,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Estimating token usage for an AI workflow](Estimating-token-usage-for-an-AI-workflow.md)
 
+- [Estimating the cost of an AI API workflow](Estimating-the-cost-of-an-AI-API-workflow.md)
+
 ## Business Intelligence
 
 - [Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)

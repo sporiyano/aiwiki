@@ -60,3 +60,4 @@
 - [Marketing: Tracking campaign links with Google Analytics](Tracking-campaign-links-with-Google-Analytics.md)
 - [Automation: Reviewing OCR results from scanned documents](Reviewing-OCR-results-from-scanned-documents.md)
 - [Automation: Validating structured AI responses before importing records](Validating-structured-AI-responses-before-importing-records.md)
+- [Finance: Estimating the cost of an AI API workflow](Estimating-the-cost-of-an-AI-API-workflow.md)
