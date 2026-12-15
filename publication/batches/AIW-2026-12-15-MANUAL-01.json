@@ -51,8 +51,15 @@
       "subject": "Information classification and third-party data handling",
       "description": "Classify business information before entering it into AI.\nCheck service policies and remove unnecessary identifiers.\nCreate a practical staff approval rule.",
       "path": "wiki/Deciding-what-business-data-to-share-with-AI.md",
-      "wordCount": 390,
-      "topicId": "aiw-deciding-what-business-data-to-share-with-ai"
+      "wordCount": 3041,
+      "topicId": "aiw-deciding-what-business-data-to-share-with-ai",
+      "originalWordCount": 390,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Marketing",
