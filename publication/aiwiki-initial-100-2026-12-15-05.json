@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-05",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 20,
+  "articleCount": 1,
+  "remainingAtCommit": 79,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Using fictional customer records to test AI workflows",
+      "category": "Security",
+      "slug": "Using-fictional-customer-records-to-test-AI-workflows",
+      "path": "wiki/Using-fictional-customer-records-to-test-AI-workflows.md",
+      "wordCount": 3015,
+      "published": "2026-12-15",
+      "subject": "Privacy-conscious fictional test data",
+      "description": "Distinguish fictional, pseudonymized and synthetic records.\nBuild test cases with independently defined expected results.\nAssess disclosure risk and maintain the test set.",
+      "topicId": "aiw-using-fictional-customer-records-to-test-ai-workflows",
+      "sources": [
+        "https://doi.org/10.6028/NIST.SP.800-188"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

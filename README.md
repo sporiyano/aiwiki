@@ -78,7 +78,7 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Category | What you will learn | Available articles |
 | --- | --- | --- |
-| Security | Decide what information may be shared with an AI service and reduce confidentiality risks. | [Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md) |
+| Security | Decide what information may be shared with an AI service and reduce confidentiality risks. |[Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md) · [Using fictional customer records to test AI workflows](wiki/Using-fictional-customer-records-to-test-AI-workflows.md) |
 | Automation | Design repeatable processes with controls, review checkpoints and human approval. | [Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md) |
 
 ### More practical articles

@@ -14,6 +14,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
 
+- [Using fictional customer records to test AI workflows](Using-fictional-customer-records-to-test-AI-workflows.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
