@@ -134,6 +134,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Checking charts generated from business data](Checking-charts-generated-from-business-data.md)
 
+- [Reviewing AI-written alternative text for images](Reviewing-AI-written-alternative-text-for-images.md)
+
 ## HR
 
 - [Reviewing AI-assisted hiring tools for accessibility before use](Reviewing-AI-assisted-hiring-tools-for-accessibility.md)

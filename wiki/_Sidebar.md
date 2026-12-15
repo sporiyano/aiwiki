@@ -62,3 +62,4 @@
 - [Automation: Validating structured AI responses before importing records](Validating-structured-AI-responses-before-importing-records.md)
 - [Finance: Estimating the cost of an AI API workflow](Estimating-the-cost-of-an-AI-API-workflow.md)
 - [Administration: Reviewing document versions before approving AI edits](Reviewing-document-versions-before-approving-AI-edits.md)
+- [Graphics: Reviewing AI-written alternative text for images](Reviewing-AI-written-alternative-text-for-images.md)

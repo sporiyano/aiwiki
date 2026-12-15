@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-46",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 61,
+  "articleCount": 1,
+  "remainingAtCommit": 38,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI-written alternative text for images",
+      "category": "Graphics",
+      "slug": "Reviewing-AI-written-alternative-text-for-images",
+      "path": "wiki/Reviewing-AI-written-alternative-text-for-images.md",
+      "wordCount": 3014,
+      "published": "2026-12-15",
+      "subject": "Accessible image descriptions",
+      "description": "Identify each image's purpose on the page.\nReview generated descriptions against source images.\nTest rendered controls and maintain approvals.",
+      "topicId": "aiw-reviewing-ai-written-alternative-text-for-images",
+      "sources": [
+        "https://www.w3.org/WAI/tutorials/images/",
+        "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
