@@ -12,6 +12,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing AI translations for customer instructions](Reviewing-AI-translations-for-customer-instructions.md)
 
+- [Choosing between prompting, retrieval and fine-tuning](Choosing-between-prompting-retrieval-and-fine-tuning.md)
+
 ## Security
 
 - [Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)

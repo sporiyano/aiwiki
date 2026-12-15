@@ -56,7 +56,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | Category | What you will learn | Available articles |
 | --- | --- | --- |
 | Getting Started | Choose a business problem, assess suitability and measure the result of a pilot. | [Choosing a first AI project for a small business](wiki/Choose-your-first-AI-business-pilot.md) |
-| Working with AI | Write clear instructions, supply useful context and produce consistent outputs. |[Writing a reusable AI prompt for routine business work](wiki/Writing-a-reusable-task-prompt.md) · [Reviewing AI translations for customer instructions](wiki/Reviewing-AI-translations-for-customer-instructions.md) |
+| Working with AI | Write clear instructions, supply useful context and produce consistent outputs. |[Writing a reusable AI prompt for routine business work](wiki/Writing-a-reusable-task-prompt.md) · [Reviewing AI translations for customer instructions](wiki/Reviewing-AI-translations-for-customer-instructions.md) · [Choosing between prompting, retrieval and fine-tuning](wiki/Choosing-between-prompting-retrieval-and-fine-tuning.md) |
 
 ### Customers, sales and marketing
 

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-36",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 51,
+  "articleCount": 1,
+  "remainingAtCommit": 48,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Choosing between prompting, retrieval and fine-tuning",
+      "category": "Working with AI",
+      "slug": "Choosing-between-prompting-retrieval-and-fine-tuning",
+      "path": "wiki/Choosing-between-prompting-retrieval-and-fine-tuning.md",
+      "wordCount": 3042,
+      "published": "2026-12-15",
+      "subject": "Model adaptation choices",
+      "description": "Diagnose whether a failure concerns source knowledge or behavior.\nCompare prompting, retrieval and fine-tuning on approved cases.\nPlan source updates, access controls and evaluation ownership.",
+      "topicId": "aiw-choosing-between-prompting-retrieval-and-fine-tuning",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
+        "https://developers.google.com/machine-learning/crash-course/llm/tuning"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
