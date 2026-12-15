@@ -94,6 +94,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing webhook deliveries in a business integration](Reviewing-webhook-deliveries-in-a-business-integration.md)
 
+- [Reviewing OCR results from scanned documents](Reviewing-OCR-results-from-scanned-documents.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)

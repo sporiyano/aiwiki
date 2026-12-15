@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-42",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 57,
+  "articleCount": 1,
+  "remainingAtCommit": 42,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing OCR results from scanned documents",
+      "category": "Automation",
+      "slug": "Reviewing-OCR-results-from-scanned-documents",
+      "path": "wiki/Reviewing-OCR-results-from-scanned-documents.md",
+      "wordCount": 3002,
+      "published": "2026-12-15",
+      "subject": "Document recognition quality",
+      "description": "Compare extracted fields with scanned pages.\nTest tables, confidence and exception routing.\nReconcile imports and retain correction evidence.",
+      "topicId": "aiw-reviewing-ocr-results-from-scanned-documents",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr",
+        "https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/document-intelligence/transparency-note"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
