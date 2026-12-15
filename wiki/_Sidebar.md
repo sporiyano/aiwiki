@@ -42,3 +42,4 @@
 - [Business Intelligence: Reviewing AI-generated SQL reports](Reviewing-AI-generated-SQL-reports.md)
 - [Business Intelligence: Coding open-ended customer feedback with AI](Coding-open-ended-customer-feedback-with-AI.md)
 - [Social Media: Reviewing scheduled LinkedIn Page posts drafted with AI](Reviewing-scheduled-LinkedIn-Page-posts-drafted-with-AI.md)
+- [Prompts: Testing prompt changes before release](Testing-prompt-changes-before-release.md)

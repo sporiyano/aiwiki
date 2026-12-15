@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-26",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 41,
+  "articleCount": 1,
+  "remainingAtCommit": 58,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Testing prompt changes before release",
+      "category": "Prompts",
+      "slug": "Testing-prompt-changes-before-release",
+      "path": "wiki/Testing-prompt-changes-before-release.md",
+      "wordCount": 3003,
+      "published": "2026-12-15",
+      "subject": "Prompt regression testing",
+      "description": "Version prompts and build cases for normal and exceptional behavior.\nCompare baseline and candidate results with critical failures visible.\nRecord release approval, deployment verification and rollback plans.",
+      "topicId": "aiw-testing-prompt-changes-before-release",
+      "sources": [
+        "https://docs.github.com/en/actions/get-started/continuous-integration",
+        "https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

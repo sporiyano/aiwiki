@@ -123,3 +123,7 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Industries
 
 - [Reviewing inventory reorder suggestions with AI](Reviewing-inventory-reorder-suggestions-with-AI.md)
+
+## Prompts
+
+- [Testing prompt changes before release](Testing-prompt-changes-before-release.md)

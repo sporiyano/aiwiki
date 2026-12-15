@@ -85,6 +85,7 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Category | Subject | Available articles |
 | --- | --- | --- |
+| Prompts | Prompt regression testing | [Testing prompt changes before release](wiki/Testing-prompt-changes-before-release.md) |
 | Industries | Retail inventory planning | [Reviewing inventory reorder suggestions with AI](wiki/Reviewing-inventory-reorder-suggestions-with-AI.md) |
 | Administration | Meeting recap verification | [Reviewing AI meeting recaps in Microsoft Teams](wiki/Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md) |
 | E-commerce | Product descriptions, variants and catalog verification. |[Drafting accurate online product descriptions](wiki/Drafting-accurate-online-product-descriptions-with-AI.md) · [Checking product variants in an AI-assisted catalog](wiki/Checking-product-variants-in-an-AI-assisted-catalog.md) |
