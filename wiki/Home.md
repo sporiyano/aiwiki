@@ -84,6 +84,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
 
+- [Reviewing scheduled LinkedIn Page posts drafted with AI](Reviewing-scheduled-LinkedIn-Page-posts-drafted-with-AI.md)
+
 ## Troubleshooting
 
 - [Checking factual claims in AI drafts against original sources](Checking-factual-claims-in-AI-drafts.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-25",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 40,
+  "articleCount": 1,
+  "remainingAtCommit": 59,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing scheduled LinkedIn Page posts drafted with AI",
+      "category": "Social Media",
+      "slug": "Reviewing-scheduled-LinkedIn-Page-posts-drafted-with-AI",
+      "path": "wiki/Reviewing-scheduled-LinkedIn-Page-posts-drafted-with-AI.md",
+      "wordCount": 3025,
+      "published": "2026-12-15",
+      "subject": "Page publishing review",
+      "description": "Check source facts, permissions and assets before scheduling a Page post.\nVerify the saved queue entry and handle changes before publication.\nConfirm the public post and reconcile the editorial register.",
+      "topicId": "aiw-reviewing-scheduled-linkedin-page-posts-drafted-with-ai",
+      "sources": [
+        "https://www.linkedin.com/help/linkedin/answer/a1419179/schedule-a-post-for-a-linkedin-page?lang=en",
+        "https://www.linkedin.com/help/linkedin/answer/a9596589"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
