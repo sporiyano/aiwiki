@@ -70,7 +70,7 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Category | What you will learn | Available articles |
 | --- | --- | --- |
-| Administration | Organize everyday office work, assign responsibilities and track follow-up. | [Turning meeting notes into an accountable action register](wiki/Turning-meeting-notes-into-action-items.md) |
+| Administration | Organize everyday office work, assign responsibilities and track follow-up. |[Turning meeting notes into an accountable action register](wiki/Turning-meeting-notes-into-action-items.md) · [Finding meeting times with calendar free and busy data](wiki/Finding-meeting-times-with-calendar-free-and-busy-data.md) |
 | Finance | Review financial information and identify discrepancies without delegating payment authority. |[Using AI to organize invoice exceptions without authorizing payments](wiki/Checking-invoice-exceptions-with-AI.md) · [Building a weekly cash flow forecast for an AI-assisted business](wiki/Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md) · [Estimating token usage for an AI workflow](wiki/Estimating-token-usage-for-an-AI-workflow.md) |
 | Business Intelligence | Interpret business data, check calculations and turn records into useful reports. |[Checking AI-assisted weekly sales summaries against spreadsheet totals](wiki/Checking-weekly-sales-summaries.md) · [Validating spreadsheet entries before using them in AI summaries](wiki/Validating-spreadsheet-entries-before-AI-summaries.md) · [Testing hybrid search for a business knowledge base](wiki/Testing-hybrid-search-for-a-business-knowledge-base.md) |
 

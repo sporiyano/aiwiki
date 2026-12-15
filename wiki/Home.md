@@ -44,6 +44,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)
 
+- [Finding meeting times with calendar free and busy data](Finding-meeting-times-with-calendar-free-and-busy-data.md)
+
 ## Finance
 
 - [Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)

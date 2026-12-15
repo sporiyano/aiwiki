@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-21",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 36,
+  "articleCount": 1,
+  "remainingAtCommit": 63,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Finding meeting times with calendar free and busy data",
+      "category": "Administration",
+      "slug": "Finding-meeting-times-with-calendar-free-and-busy-data",
+      "path": "wiki/Finding-meeting-times-with-calendar-free-and-busy-data.md",
+      "wordCount": 3004,
+      "published": "2026-12-15",
+      "subject": "Calendar scheduling",
+      "description": "Calculate candidate meeting windows from availability while protecting private calendar details.",
+      "topicId": "aiw-finding-meeting-times-with-calendar-free-and-busy-data",
+      "sources": [
+        "https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query",
+        "https://developers.google.com/workspace/calendar/api/guides/events"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
