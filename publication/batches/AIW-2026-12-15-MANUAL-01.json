@@ -112,8 +112,15 @@
       "subject": "Meeting summarization and task accountability",
       "description": "Prepare a verified set of meeting notes.\nExtract decisions, proposed actions, owners and due dates.\nReconcile the register against the source before distribution.",
       "path": "wiki/Turning-meeting-notes-into-action-items.md",
-      "wordCount": 355,
-      "topicId": "aiw-turning-meeting-notes-into-action-items"
+      "wordCount": 3063,
+      "topicId": "aiw-turning-meeting-notes-into-action-items",
+      "originalWordCount": 355,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Finance",
