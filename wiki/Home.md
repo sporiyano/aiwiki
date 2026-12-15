@@ -60,6 +60,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Managing retention of AI-generated business drafts](Managing-retention-of-AI-generated-business-drafts.md)
 
+- [Reviewing document versions before approving AI edits](Reviewing-document-versions-before-approving-AI-edits.md)
+
 ## Finance
 
 - [Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)

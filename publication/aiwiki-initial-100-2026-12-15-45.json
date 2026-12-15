@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-45",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 60,
+  "articleCount": 1,
+  "remainingAtCommit": 39,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing document versions before approving AI edits",
+      "category": "Administration",
+      "slug": "Reviewing-document-versions-before-approving-AI-edits",
+      "path": "wiki/Reviewing-document-versions-before-approving-AI-edits.md",
+      "wordCount": 3026,
+      "published": "2026-12-15",
+      "subject": "Document revision review",
+      "description": "Compare AI edits with approved requirements.\nUse version history and approval records.\nVerify the released procedure and dependencies.",
+      "topicId": "aiw-reviewing-document-versions-before-approving-ai-edits",
+      "sources": [
+        "https://support.google.com/docs/answer/190843",
+        "https://developers.google.com/workspace/drive/api/guides/manage-revisions"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
