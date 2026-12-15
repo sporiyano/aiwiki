@@ -141,3 +141,7 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Prompts
 
 - [Testing prompt changes before release](Testing-prompt-changes-before-release.md)
+
+## Glossary
+
+- [Understanding embeddings and vector similarity](Understanding-embeddings-and-vector-similarity.md)

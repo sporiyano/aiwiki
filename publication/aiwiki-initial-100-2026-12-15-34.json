@@ -1,0 +1,28 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-34",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 49,
+  "articleCount": 1,
+  "remainingAtCommit": 50,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Understanding embeddings and vector similarity",
+      "category": "Glossary",
+      "slug": "Understanding-embeddings-and-vector-similarity",
+      "path": "wiki/Understanding-embeddings-and-vector-similarity.md",
+      "wordCount": 3003,
+      "published": "2026-12-15",
+      "subject": "Embeddings and similarity",
+      "description": "Explain vectors, cosine similarity and retrieval scores with calculations.\nTrace source preparation and test relevance against known cases.\nDocument model compatibility, limitations and index changes.",
+      "topicId": "aiw-understanding-embeddings-and-vector-similarity",
+      "sources": [
+        "https://developers.google.com/machine-learning/crash-course/embeddings",
+        "https://developers.google.com/machine-learning/clustering/dnn-clustering/supervised-similarity",
+        "https://docs.cloud.google.com/gemini/platform/models/embeddings/task-types"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

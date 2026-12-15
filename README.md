@@ -85,6 +85,7 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Category | Subject | Available articles |
 | --- | --- | --- |
+| Glossary | Embeddings and similarity | [Understanding embeddings and vector similarity](wiki/Understanding-embeddings-and-vector-similarity.md) |
 | Prompts | Prompt regression testing | [Testing prompt changes before release](wiki/Testing-prompt-changes-before-release.md) |
 | Industries | Retail inventory planning | [Reviewing inventory reorder suggestions with AI](wiki/Reviewing-inventory-reorder-suggestions-with-AI.md) |
 | Administration | Meeting recap verification | [Reviewing AI meeting recaps in Microsoft Teams](wiki/Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md) |
