@@ -31,3 +31,4 @@
 - [Security: Handling suspicious email reports in Microsoft 365](Handling-suspicious-email-reports-in-Microsoft-365.md)
 - [Security: Checking document permissions in AI search](Checking-document-permissions-in-AI-search.md)
 - [Automation: Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
+- [Working with AI: Reviewing AI translations for customer instructions](Reviewing-AI-translations-for-customer-instructions.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-15",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 30,
+  "articleCount": 1,
+  "remainingAtCommit": 69,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI translations for customer instructions",
+      "category": "Working with AI",
+      "slug": "Reviewing-AI-translations-for-customer-instructions",
+      "path": "wiki/Reviewing-AI-translations-for-customer-instructions.md",
+      "wordCount": 3005,
+      "published": "2026-12-15",
+      "subject": "Translation quality review",
+      "description": "Prepare versioned source text, check meaning and layout with qualified reviewers, and maintain localized pages.",
+      "topicId": "aiw-reviewing-ai-translations-for-customer-instructions",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/cognitive-services/translator/custom-translator/what-is-dictionary",
+        "https://www.w3.org/TR/string-meta/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

@@ -10,6 +10,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Writing a reusable AI prompt for routine business work](Writing-a-reusable-task-prompt.md)
 
+- [Reviewing AI translations for customer instructions](Reviewing-AI-translations-for-customer-instructions.md)
+
 ## Security
 
 - [Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
