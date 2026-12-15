@@ -15,7 +15,7 @@
       "wordCount": 3018,
       "published": "2026-12-15",
       "subject": "Product feed validation",
-      "description": "Map sellable variants, verify catalog attributes and reconcile destination processing results.",
+      "description": "Map each sellable variant to its catalog and family identifiers.\nVerify attributes, prices and landing pages against the source.\nReconcile destination diagnostics after each correction.",
       "topicId": "aiw-checking-product-variants-in-an-ai-assisted-catalog",
       "sources": [
         "https://support.google.com/merchants/answer/6324507",

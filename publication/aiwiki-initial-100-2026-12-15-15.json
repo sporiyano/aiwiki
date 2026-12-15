@@ -15,7 +15,7 @@
       "wordCount": 3005,
       "published": "2026-12-15",
       "subject": "Translation quality review",
-      "description": "Prepare versioned source text, check meaning and layout with qualified reviewers, and maintain localized pages.",
+      "description": "Prepare versioned source instructions and approved terminology.\nCheck translated meaning, numbers and layout with qualified reviewers.\nVerify the public page and track changes across languages.",
       "topicId": "aiw-reviewing-ai-translations-for-customer-instructions",
       "sources": [
         "https://learn.microsoft.com/en-us/azure/cognitive-services/translator/custom-translator/what-is-dictionary",

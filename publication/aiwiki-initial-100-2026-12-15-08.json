@@ -15,7 +15,7 @@
       "wordCount": 3029,
       "published": "2026-12-15",
       "subject": "Cash flow forecasting",
-      "description": "Build and reconcile a weekly cash forecast, test payment timing and review AI-assisted observations.",
+      "description": "Schedule expected receipts and payments in a rolling forecast.\nTest delayed payments and reconcile estimates with actual cash.\nDocument assumptions before using the forecast for decisions.",
       "topicId": "aiw-building-a-weekly-cash-flow-forecast-for-an-ai-assisted-business",
       "sources": [
         "https://www.sba.gov/counseling/manage-your-business/",

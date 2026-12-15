@@ -15,7 +15,7 @@
       "wordCount": 3064,
       "published": "2026-12-15",
       "subject": "SQL report validation",
-      "description": "Review generated queries for scope, correct aggregation and reproducible results before releasing reports.",
+      "description": "Review SQL against the approved reporting definition and access scope.\nTest joins, filters and aggregations with fictional records.\nReconcile results and retain versioned query review evidence.",
       "topicId": "aiw-reviewing-ai-generated-sql-reports",
       "sources": [
         "https://www.postgresql.org/docs/current/using-explain.html",

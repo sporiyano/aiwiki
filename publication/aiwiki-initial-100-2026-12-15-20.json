@@ -15,7 +15,7 @@
       "wordCount": 3014,
       "published": "2026-12-15",
       "subject": "Structured data validation",
-      "description": "Validate schemas, business meaning and provenance before importing model-extracted records.",
+      "description": "Define the receiving schema and validate extracted values.\nCheck units, source evidence and business rules before import.\nRoute exceptions and test duplicate prevention.",
       "topicId": "aiw-validating-structured-ai-output-before-import",
       "sources": [
         "https://ai.google.dev/gemini-api/docs/structured-output",

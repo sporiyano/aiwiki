@@ -15,7 +15,7 @@
       "wordCount": 3002,
       "published": "2026-12-15",
       "subject": "Search relevance evaluation",
-      "description": "Compare keyword, vector and hybrid search with traceable test cases and inspect ranking failures.",
+      "description": "Compare keyword, vector and hybrid retrieval on the same cases.\nInspect candidate rankings and answer evidence separately.\nDocument failures, access rules and release decisions.",
       "topicId": "aiw-testing-hybrid-search-for-a-business-knowledge-base",
       "sources": [
         "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",

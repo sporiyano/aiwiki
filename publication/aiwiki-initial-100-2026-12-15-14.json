@@ -15,7 +15,7 @@
       "wordCount": 3022,
       "published": "2026-12-15",
       "subject": "Event delivery and recovery",
-      "description": "Validate webhook events, prevent duplicate jobs and verify recovery before releasing generated drafts.",
+      "description": "Validate webhook signatures and check the event's approved scope.\nQueue work durably and prevent duplicate processing.\nTest missed deliveries, retries and recovery before release.",
       "topicId": "aiw-verifying-webhook-deliveries-in-ai-workflows",
       "sources": [
         "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks",

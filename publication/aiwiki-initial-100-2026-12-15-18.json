@@ -15,7 +15,7 @@
       "wordCount": 3003,
       "published": "2026-12-15",
       "subject": "Document accessibility",
-      "description": "Inspect PDF structure, reading order, forms and alternatives before releasing AI-assisted documents.",
+      "description": "Prepare structured source documents and inspect exported PDF tags.\nCheck reading order, form navigation and text alternatives.\nVerify the final distributed file and record unresolved issues.",
       "topicId": "aiw-checking-accessible-pdfs-produced-from-ai-drafts",
       "sources": [
         "https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/create-and-check-accessible-pdfs/create-verify-pdf-accessibility.html",

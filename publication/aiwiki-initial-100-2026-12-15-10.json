@@ -15,7 +15,7 @@
       "wordCount": 3065,
       "published": "2026-12-15",
       "subject": "Campaign link measurement",
-      "description": "Create, test and interpret campaign URLs using consistent UTM values and verified reporting.",
+      "description": "Assign consistent source, medium and campaign values to links.\nTest destinations and inspect the resulting analytics reports.\nDocument attribution limits and maintain a campaign register.",
       "topicId": "aiw-tracking-ai-assisted-marketing-links-with-utm-parameters",
       "sources": [
         "https://support.google.com/analytics/answer/10917952",

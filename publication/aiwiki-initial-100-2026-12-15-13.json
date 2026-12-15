@@ -15,7 +15,7 @@
       "wordCount": 3008,
       "published": "2026-12-15",
       "subject": "Retrieval authorization",
-      "description": "Trace permission enforcement through indexing, retrieval and caches, and test access with fictional documents.",
+      "description": "Trace authorization through indexing, retrieval and answer generation.\nTest permitted and restricted documents with fictional identities.\nReview permission changes, caches and citations before release.",
       "topicId": "aiw-checking-document-permissions-in-ai-search",
       "sources": [
         "https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search",

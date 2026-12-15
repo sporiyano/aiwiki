@@ -15,7 +15,7 @@
       "wordCount": 3017,
       "published": "2026-12-15",
       "subject": "Retail inventory planning",
-      "description": "Calculate reorder points, check dated stock availability and review purchasing suggestions before approval.",
+      "description": "Calculate reorder points from demand, lead time and safety stock.\nCheck dated receipts, reservations and supplier pack sizes.\nRecord the buyer's decision and review actual outcomes.",
       "topicId": "aiw-reviewing-inventory-reorder-suggestions-with-ai",
       "sources": [
         "https://docs.oracle.com/cd/A60725_05/html/comnls/us/inv/roplan.htm",

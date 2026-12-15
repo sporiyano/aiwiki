@@ -15,7 +15,7 @@
       "wordCount": 3007,
       "published": "2026-12-15",
       "subject": "AI usage budgeting",
-      "description": "Measure request usage, estimate costs with dated rates and reconcile actual provider charges.",
+      "description": "Measure request usage and record dated pricing assumptions.\nEstimate costs across task types, retries and scenarios.\nReconcile provider usage with application records.",
       "topicId": "aiw-estimating-token-usage-for-an-ai-workflow",
       "sources": [
         "https://ai.google.dev/gemini-api/docs/tokens",

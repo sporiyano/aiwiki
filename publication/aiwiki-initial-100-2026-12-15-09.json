@@ -15,7 +15,7 @@
       "wordCount": 3040,
       "published": "2026-12-15",
       "subject": "Comparative evaluation",
-      "description": "Prepare comparable cases, score responses without brand bias and document the limits of a tool comparison.",
+      "description": "Prepare comparable tasks and a scoring guide for two assistants.\nBlind reviewers to product names and record critical failures.\nInterpret results with sample size, cost and operational limits in view.",
       "topicId": "aiw-comparing-ai-assistants-with-a-blinded-review",
       "sources": [
         "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",

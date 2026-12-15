@@ -15,7 +15,7 @@
       "wordCount": 3152,
       "published": "2026-12-15",
       "subject": "Meeting recap verification",
-      "description": "Check generated meeting decisions and assignments against authorized evidence, with access and correction procedures.",
+      "description": "Check generated meeting decisions against authorized evidence.\nConfirm owners, dates and approval status before updating tasks.\nRecord corrections and protect sensitive recap material.",
       "topicId": "aiw-reviewing-ai-meeting-recaps-in-microsoft-teams",
       "sources": [
         "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-without-saving-transcripts",

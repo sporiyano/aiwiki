@@ -15,7 +15,7 @@
       "wordCount": 3009,
       "published": "2026-12-15",
       "subject": "Phishing report triage",
-      "description": "Route suspicious email reports, preserve evidence and use AI only for checked, sanitized timelines.",
+      "description": "Route suspicious messages through the approved reporting process.\nPreserve evidence and escalate reported interactions or payment requests.\nUse sanitized AI timelines only after checking source observations.",
       "topicId": "aiw-handling-suspicious-email-reports-in-microsoft-365",
       "sources": [
         "https://learn.microsoft.com/en-us/defender-office-365/submissions-outlook-report-messages?view=o365-worldwide",
