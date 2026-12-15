@@ -19,3 +19,5 @@
 
 - [ ] Completed the [prose quality review](prose-quality-standard.md) for every paragraph, heading, caption, list and table; no unresolved defects, unsupported claims, formulaic rhetoric, template residue, or invalid citations remain.
 - [ ] Re-read the rendered article after corrections; publication is blocked if any required check fails. No AI-detector score substitutes for editorial review.
+
+- [ ] Verified at least 3,000 qualifying words of substantive original article body prose, excluding titles, metadata, references, navigation, standalone URLs, code blocks and editorial notes. No exceptions; do not publish if below minimum. Word count recorded in tracker. No padding or repetition.
