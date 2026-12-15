@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-32",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 47,
+  "articleCount": 1,
+  "remainingAtCommit": 52,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI sales forecasts against the pipeline",
+      "category": "Sales",
+      "slug": "Reviewing-AI-sales-forecasts-against-the-pipeline",
+      "path": "wiki/Reviewing-AI-sales-forecasts-against-the-pipeline.md",
+      "wordCount": 3001,
+      "published": "2026-12-15",
+      "subject": "Sales forecast review",
+      "description": "Check opportunity quality and calculate a transparent weighted baseline.\nCompare predictions, commitments and actual results at matching horizons.\nRecord scenarios, assumptions and verified explanations for differences.",
+      "topicId": "aiw-reviewing-ai-sales-forecasts-against-the-pipeline",
+      "sources": [
+        "https://learn.microsoft.com/en-us/dynamics365/sales/analyze-revenue-outcome-using-predictive-forecasting",
+        "https://learn.microsoft.com/en-us/dynamics365/guidance/reference-architectures/sales-opportunity-health"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

@@ -48,3 +48,4 @@
 - [Security: Testing Power BI row-level security for business reports](Testing-Power-BI-row-level-security-for-business-reports.md)
 - [Graphics: Checking charts generated from business data](Checking-charts-generated-from-business-data.md)
 - [Customer Service: Evaluating AI routing for incoming support tickets](Evaluating-AI-routing-for-incoming-support-tickets.md)
+- [Sales: Reviewing AI sales forecasts against the pipeline](Reviewing-AI-sales-forecasts-against-the-pipeline.md)

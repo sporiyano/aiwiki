@@ -36,6 +36,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
 
+- [Reviewing AI sales forecasts against the pipeline](Reviewing-AI-sales-forecasts-against-the-pipeline.md)
+
 ## Customer Service
 
 - [Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
