@@ -26,6 +26,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Testing Power BI row-level security for business reports](Testing-Power-BI-row-level-security-for-business-reports.md)
 
+- [Reviewing row-level access in Power BI](Reviewing-row-level-access-in-Power-BI.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)

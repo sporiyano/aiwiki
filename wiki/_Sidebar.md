@@ -56,3 +56,4 @@
 - [Automation: Checking AI-generated Excel formulas](Checking-AI-generated-Excel-formulas.md)
 - [Business Intelligence: Inspecting data quality in Power Query](Inspecting-data-quality-in-Power-Query.md)
 - [Automation: Reviewing webhook deliveries in a business integration](Reviewing-webhook-deliveries-in-a-business-integration.md)
+- [Security: Reviewing row-level access in Power BI](Reviewing-row-level-access-in-Power-BI.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-40",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 55,
+  "articleCount": 1,
+  "remainingAtCommit": 44,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing row-level access in Power BI",
+      "category": "Security",
+      "slug": "Reviewing-row-level-access-in-Power-BI",
+      "path": "wiki/Reviewing-row-level-access-in-Power-BI.md",
+      "wordCount": 3050,
+      "published": "2026-12-15",
+      "subject": "Power BI row-level security",
+      "description": "Define branch-level access rules.\nTest model relationships and role membership.\nDocument effective access and release evidence.",
+      "topicId": "aiw-reviewing-row-level-access-in-power-bi",
+      "sources": [
+        "https://learn.microsoft.com/en-us/power-bi/enterprise/service-admin-rls",
+        "https://learn.microsoft.com/en-us/power-bi/guidance/rls-guidance"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
