@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-28",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 43,
+  "articleCount": 1,
+  "remainingAtCommit": 56,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Comparing customer retention by acquisition cohort",
+      "category": "Growth",
+      "slug": "Comparing-customer-retention-by-acquisition-cohort",
+      "path": "wiki/Comparing-customer-retention-by-acquisition-cohort.md",
+      "wordCount": 3015,
+      "published": "2026-12-15",
+      "subject": "Retention analysis",
+      "description": "Define acquisition and return criteria for comparable cohorts.\nCalculate age-specific rates and distinguish incomplete periods.\nCheck source definitions and interpret differences with their limitations.",
+      "topicId": "aiw-comparing-customer-retention-by-acquisition-cohort",
+      "sources": [
+        "https://support.google.com/analytics/answer/9670133"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

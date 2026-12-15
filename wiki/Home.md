@@ -94,6 +94,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Calculating break-even sales for an AI-assisted business idea](Calculating-break-even-sales-for-an-AI-business-idea.md)
 
+- [Comparing customer retention by acquisition cohort](Comparing-customer-retention-by-acquisition-cohort.md)
+
 ## Graphics
 
 - [Writing accessible image descriptions with an AI assistant](Writing-accessible-image-descriptions-with-AI.md)

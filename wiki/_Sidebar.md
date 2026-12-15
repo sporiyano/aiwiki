@@ -44,3 +44,4 @@
 - [Social Media: Reviewing scheduled LinkedIn Page posts drafted with AI](Reviewing-scheduled-LinkedIn-Page-posts-drafted-with-AI.md)
 - [Prompts: Testing prompt changes before release](Testing-prompt-changes-before-release.md)
 - [Audio and Video: Reviewing synthetic narration for technical training](Reviewing-synthetic-narration-for-technical-training.md)
+- [Growth: Comparing customer retention by acquisition cohort](Comparing-customer-retention-by-acquisition-cohort.md)
