@@ -87,8 +87,15 @@
       "subject": "Invoice review and payment controls",
       "description": "Compare invoice fields with approved purchasing records.\nIdentify discrepancies without exposing unnecessary financial information.\nRequire independent verification and human payment approval.",
       "path": "wiki/Checking-invoice-exceptions-with-AI.md",
-      "wordCount": 340,
-      "topicId": "aiw-checking-invoice-exceptions-with-ai"
+      "wordCount": 3070,
+      "topicId": "aiw-checking-invoice-exceptions-with-ai",
+      "originalWordCount": 340,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Business Intelligence",
