@@ -63,3 +63,4 @@
 - [Finance: Estimating the cost of an AI API workflow](Estimating-the-cost-of-an-AI-API-workflow.md)
 - [Administration: Reviewing document versions before approving AI edits](Reviewing-document-versions-before-approving-AI-edits.md)
 - [Graphics: Reviewing AI-written alternative text for images](Reviewing-AI-written-alternative-text-for-images.md)
+- [Audio and Video: Reviewing automatic captions for training videos](Reviewing-automatic-captions-for-training-videos.md)

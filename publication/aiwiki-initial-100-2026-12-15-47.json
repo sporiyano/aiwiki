@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-47",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 62,
+  "articleCount": 1,
+  "remainingAtCommit": 37,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing automatic captions for training videos",
+      "category": "Audio and Video",
+      "slug": "Reviewing-automatic-captions-for-training-videos",
+      "path": "wiki/Reviewing-automatic-captions-for-training-videos.md",
+      "wordCount": 3007,
+      "published": "2026-12-15",
+      "subject": "Caption quality review",
+      "description": "Compare caption drafts with the recording.\nCheck timing, terminology and speaker cues.\nVerify the published player and track.",
+      "topicId": "aiw-reviewing-automatic-captions-for-training-videos",
+      "sources": [
+        "https://www.w3.org/WAI/media/av/captions/",
+        "https://www.w3.org/WAI/media/av/transcripts/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

@@ -152,6 +152,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing synthetic narration for technical training](Reviewing-synthetic-narration-for-technical-training.md)
 
+- [Reviewing automatic captions for training videos](Reviewing-automatic-captions-for-training-videos.md)
+
 ## E-commerce
 
 - [Drafting accurate online product descriptions with AI](Drafting-accurate-online-product-descriptions-with-AI.md)
