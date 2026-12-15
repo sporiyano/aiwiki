@@ -67,3 +67,4 @@
 - [AI Tools: Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)
 - [Marketing: Testing AI-written marketing variants](Testing-AI-written-marketing-variants.md)
 - [Customer Service: Reviewing AI translations of customer instructions](Reviewing-AI-translations-of-customer-instructions.md)
+- [AI Tools: Reviewing model licenses before business deployment](Reviewing-model-licenses-before-business-deployment.md)

@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-51",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 66,
+  "articleCount": 1,
+  "remainingAtCommit": 33,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing model licenses before business deployment",
+      "category": "AI Tools",
+      "slug": "Reviewing-model-licenses-before-business-deployment",
+      "path": "wiki/Reviewing-model-licenses-before-business-deployment.md",
+      "wordCount": 3016,
+      "published": "2026-12-15",
+      "subject": "Model license review",
+      "description": "Identify artifacts and applicable terms.\nDocument intended use and approval scope.\nVerify notices and deployment inventory.",
+      "topicId": "aiw-reviewing-model-licenses-before-business-deployment",
+      "sources": [
+        "https://huggingface.co/docs/hub/model-cards",
+        "https://huggingface.co/docs/hub/repositories-licenses"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

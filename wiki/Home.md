@@ -116,6 +116,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Sizing memory for a local language model](Sizing-memory-for-a-local-language-model.md)
 
+- [Reviewing model licenses before business deployment](Reviewing-model-licenses-before-business-deployment.md)
+
 ## Social Media
 
 - [Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
