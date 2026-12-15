@@ -29,3 +29,7 @@ Published articles must never contain metacommentary: remarks about the writing 
 
 ## Mandatory prose quality standard
 Every article and revision must satisfy the [prose quality standard](prose-quality-standard.md). Any unresolved defect blocks publication. This supplements all existing content, visual and APA requirements.
+
+
+## Mandatory article length
+Every article must contain at least 3,000 words of substantive original reader-facing body prose, including glossary entries, practical guides and revised articles. This requirement supersedes any shorter-entry allowance. Exclude titles, metadata, navigation, source lists, references, standalone URLs, code blocks and editorial notes from the qualifying word count. Use complete explanations, practical context, worked examples, steps, verification and troubleshooting rather than padding. Verify the count before publication and record it in the tracker. Expand undersized existing articles in place, preserving their original URLs and publication dates. Do not publish new articles below the minimum.
