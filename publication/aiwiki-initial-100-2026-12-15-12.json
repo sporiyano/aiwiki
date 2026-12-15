@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-12",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 27,
+  "articleCount": 1,
+  "remainingAtCommit": 72,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Handling suspicious email reports in Microsoft 365",
+      "category": "Security",
+      "slug": "Handling-suspicious-email-reports-in-Microsoft-365",
+      "path": "wiki/Handling-suspicious-email-reports-in-Microsoft-365.md",
+      "wordCount": 3009,
+      "published": "2026-12-15",
+      "subject": "Phishing report triage",
+      "description": "Route suspicious email reports, preserve evidence and use AI only for checked, sanitized timelines.",
+      "topicId": "aiw-handling-suspicious-email-reports-in-microsoft-365",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-office-365/submissions-outlook-report-messages?view=o365-worldwide",
+        "https://consumer.ftc.gov/consumer-alerts/2025/04/protect-yourself-phishing-scams"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

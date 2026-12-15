@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Using fictional customer records to test AI workflows](Using-fictional-customer-records-to-test-AI-workflows.md)
 
+- [Handling suspicious email reports in Microsoft 365](Handling-suspicious-email-reports-in-Microsoft-365.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
