@@ -16,3 +16,6 @@
 - [ ] Article metadata and review date recorded; rendering and mobile accessibility checked before public release.
 
 - [ ] No metacommentary, self-reference, writing-process narration, rhetorical signposting, or boilerplate introductions/conclusions anywhere in the published article.
+
+- [ ] Completed the [prose quality review](prose-quality-standard.md) for every paragraph, heading, caption, list and table; no unresolved defects, unsupported claims, formulaic rhetoric, template residue, or invalid citations remain.
+- [ ] Re-read the rendered article after corrections; publication is blocked if any required check fails. No AI-detector score substitutes for editorial review.
