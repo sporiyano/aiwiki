@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-10",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 25,
+  "articleCount": 1,
+  "remainingAtCommit": 74,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Tracking AI-assisted marketing links with UTM parameters",
+      "category": "Marketing",
+      "slug": "Tracking-AI-assisted-marketing-links-with-UTM-parameters",
+      "path": "wiki/Tracking-AI-assisted-marketing-links-with-UTM-parameters.md",
+      "wordCount": 3065,
+      "published": "2026-12-15",
+      "subject": "Campaign link measurement",
+      "description": "Create, test and interpret campaign URLs using consistent UTM values and verified reporting.",
+      "topicId": "aiw-tracking-ai-assisted-marketing-links-with-utm-parameters",
+      "sources": [
+        "https://support.google.com/analytics/answer/10917952",
+        "https://support.google.com/analytics/answer/11242870"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

@@ -22,6 +22,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reading Google Business Profile performance reports](Reading-Google-Business-Profile-performance-reports.md)
 
+- [Tracking AI-assisted marketing links with UTM parameters](Tracking-AI-assisted-marketing-links-with-UTM-parameters.md)
+
 ## Sales
 
 - [Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)

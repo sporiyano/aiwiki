@@ -26,3 +26,4 @@
 - [Administration: Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
 - [Finance: Building a weekly cash flow forecast for an AI-assisted business](Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md)
 - [AI Tools: Comparing AI assistants with a blinded review](Comparing-AI-assistants-with-a-blinded-review.md)
+- [Marketing: Tracking AI-assisted marketing links with UTM parameters](Tracking-AI-assisted-marketing-links-with-UTM-parameters.md)
