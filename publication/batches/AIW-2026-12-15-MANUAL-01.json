@@ -1,0 +1,114 @@
+{
+  "batchId": "AIW-2026-12-15-MANUAL-01",
+  "date": "2026-12-15",
+  "publicationDestination": "main repository source",
+  "wikiDeploymentStatus": "Pending: separate wiki Git remote unavailable in current environment",
+  "review": {
+    "sourceVerification": "Authoritative source pages inspected; original worked examples and workflows; no hands-on product tests claimed",
+    "wordCountConvention": "Words in article body excluding Related articles and References; includes table entries and prompt text",
+    "publicWikiRendering": "Not verified",
+    "initialInventory": "Main repository had no article pages; live wiki inventory inaccessible"
+  },
+  "articles": [
+    {
+      "category": "Getting Started",
+      "slug": "Choose-your-first-AI-business-pilot",
+      "title": "Choosing a first AI project for a small business",
+      "subject": "AI pilot selection and measurement",
+      "description": "Select a low-risk task with a measurable baseline.\nDesign a controlled trial and check its results.\nDecide whether the workflow saves enough time to justify adoption.",
+      "path": "wiki/Choose-your-first-AI-business-pilot.md",
+      "wordCount": 438,
+      "topicId": "aiw-choose-your-first-ai-business-pilot"
+    },
+    {
+      "category": "Working with AI",
+      "slug": "Writing-a-reusable-task-prompt",
+      "title": "Writing a reusable AI prompt for routine business work",
+      "subject": "Prompt structure and validation",
+      "description": "Define task, source facts, constraints and output format.\nBuild a reusable prompt with a worked example.\nValidate results and maintain a tested version.",
+      "path": "wiki/Writing-a-reusable-task-prompt.md",
+      "wordCount": 387,
+      "topicId": "aiw-writing-a-reusable-task-prompt"
+    },
+    {
+      "category": "Security",
+      "slug": "Deciding-what-business-data-to-share-with-AI",
+      "title": "Deciding what business information can enter an AI service",
+      "subject": "Information classification and third-party data handling",
+      "description": "Classify business information before entering it into AI.\nCheck service policies and remove unnecessary identifiers.\nCreate a practical staff approval rule.",
+      "path": "wiki/Deciding-what-business-data-to-share-with-AI.md",
+      "wordCount": 390,
+      "topicId": "aiw-deciding-what-business-data-to-share-with-ai"
+    },
+    {
+      "category": "Marketing",
+      "slug": "Using-AI-for-competitor-research",
+      "title": "Using AI to organize small-business competitor research",
+      "subject": "Market research and evidence comparison",
+      "description": "Create a competitor evidence table from public sources.\nSeparate directly observed facts from interpretations.\nUse gaps in the comparison to plan customer research.",
+      "path": "wiki/Using-AI-for-competitor-research.md",
+      "wordCount": 383,
+      "topicId": "aiw-using-ai-for-competitor-research"
+    },
+    {
+      "category": "Sales",
+      "slug": "Drafting-sales-follow-ups-with-AI",
+      "title": "Drafting sales follow-ups from verified customer notes",
+      "subject": "AI-assisted sales communication",
+      "description": "Prepare approved sales facts and draft a follow-up.\nSeparate customer commitments from pending decisions.\nCheck promises, consent and factual details before sending.",
+      "path": "wiki/Drafting-sales-follow-ups-with-AI.md",
+      "wordCount": 349,
+      "topicId": "aiw-drafting-sales-follow-ups-with-ai"
+    },
+    {
+      "category": "Customer Service",
+      "slug": "Drafting-customer-service-answers-from-policy",
+      "title": "Drafting customer service answers from approved policy documents",
+      "subject": "Policy-grounded customer service",
+      "description": "Build a bounded source set for common customer questions.\nDraft answers that distinguish policy from exceptions.\nVerify policy citations and route uncertain cases to staff.",
+      "path": "wiki/Drafting-customer-service-answers-from-policy.md",
+      "wordCount": 363,
+      "topicId": "aiw-drafting-customer-service-answers-from-policy"
+    },
+    {
+      "category": "Administration",
+      "slug": "Turning-meeting-notes-into-action-items",
+      "title": "Turning meeting notes into an accountable action register",
+      "subject": "Meeting summarization and task accountability",
+      "description": "Prepare a verified set of meeting notes.\nExtract decisions, proposed actions, owners and due dates.\nReconcile the register against the source before distribution.",
+      "path": "wiki/Turning-meeting-notes-into-action-items.md",
+      "wordCount": 355,
+      "topicId": "aiw-turning-meeting-notes-into-action-items"
+    },
+    {
+      "category": "Finance",
+      "slug": "Checking-invoice-exceptions-with-AI",
+      "title": "Using AI to organize invoice exceptions without authorizing payments",
+      "subject": "Invoice review and payment controls",
+      "description": "Compare invoice fields with approved purchasing records.\nIdentify discrepancies without exposing unnecessary financial information.\nRequire independent verification and human payment approval.",
+      "path": "wiki/Checking-invoice-exceptions-with-AI.md",
+      "wordCount": 340,
+      "topicId": "aiw-checking-invoice-exceptions-with-ai"
+    },
+    {
+      "category": "Business Intelligence",
+      "slug": "Checking-weekly-sales-summaries",
+      "title": "Checking AI-assisted weekly sales summaries against spreadsheet totals",
+      "subject": "Business reporting and arithmetic verification",
+      "description": "Prepare a small dataset with consistent units and dates.\nCalculate authoritative totals and compare generated explanations.\nDistinguish numerical results from unsupported causal claims.",
+      "path": "wiki/Checking-weekly-sales-summaries.md",
+      "wordCount": 366,
+      "topicId": "aiw-checking-weekly-sales-summaries"
+    },
+    {
+      "category": "Automation",
+      "slug": "Approval-gates-for-AI-workflows",
+      "title": "Designing human approval gates for routine AI workflows",
+      "subject": "Human oversight and automation boundaries",
+      "description": "Distinguish draft generation from external actions.\nDefine approval conditions and restrict permissions.\nTest rejected and uncertain cases before enabling automation.",
+      "path": "wiki/Approval-gates-for-AI-workflows.md",
+      "wordCount": 375,
+      "topicId": "aiw-approval-gates-for-ai-workflows"
+    }
+  ]
+}

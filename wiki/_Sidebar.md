@@ -1,0 +1,13 @@
+# AI for Small Business
+
+- [Home](Home.md)
+- [Getting Started: Choosing a first AI project for a small business](Choose-your-first-AI-business-pilot.md)
+- [Working with AI: Writing a reusable AI prompt for routine business work](Writing-a-reusable-task-prompt.md)
+- [Security: Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
+- [Marketing: Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
+- [Sales: Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
+- [Customer Service: Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
+- [Administration: Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)
+- [Finance: Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
+- [Business Intelligence: Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)
+- [Automation: Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
