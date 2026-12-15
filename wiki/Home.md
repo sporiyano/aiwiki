@@ -36,6 +36,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Tracking AI-assisted marketing links with UTM parameters](Tracking-AI-assisted-marketing-links-with-UTM-parameters.md)
 
+- [Tracking campaign links with Google Analytics](Tracking-campaign-links-with-Google-Analytics.md)
+
 ## Sales
 
 - [Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)

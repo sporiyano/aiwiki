@@ -1,0 +1,28 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-41",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 56,
+  "articleCount": 1,
+  "remainingAtCommit": 43,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Tracking campaign links with Google Analytics",
+      "category": "Marketing",
+      "slug": "Tracking-campaign-links-with-Google-Analytics",
+      "path": "wiki/Tracking-campaign-links-with-Google-Analytics.md",
+      "wordCount": 3056,
+      "published": "2026-12-15",
+      "subject": "Campaign URL tracking",
+      "description": "Create consistent campaign links.\nTest placements and analytics collection.\nInterpret and reconcile acquisition reports.",
+      "topicId": "aiw-tracking-campaign-links-with-google-analytics",
+      "sources": [
+        "https://support.google.com/analytics/answer/10917952",
+        "https://support.google.com/analytics/answer/11242870",
+        "https://support.google.com/analytics/answer/15612152"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
