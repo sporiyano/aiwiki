@@ -106,7 +106,7 @@ At the end of the meeting, record which observations were checked against anothe
 
 ## See also
 
-- [Measuring a small business AI pilot](Measuring-a-small-business-AI-pilot.md)
+- [Choosing a first AI business pilot](Choose-your-first-AI-business-pilot.md)
 
 ## References
 
