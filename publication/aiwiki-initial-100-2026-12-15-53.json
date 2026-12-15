@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-53",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 68,
+  "articleCount": 1,
+  "remainingAtCommit": 31,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Keeping an AI knowledge base aligned with policy versions",
+      "category": "Automation",
+      "slug": "Keeping-an-AI-knowledge-base-aligned-with-policy-versions",
+      "path": "wiki/Keeping-an-AI-knowledge-base-aligned-with-policy-versions.md",
+      "wordCount": 3000,
+      "published": "2026-12-15",
+      "subject": "Retrieval policy version control",
+      "description": "Track policy scope and effective dates.\nTest retrieval against historical and current rules.\nVerify access and indexed versions at release.",
+      "topicId": "aiw-keeping-an-ai-knowledge-base-aligned-with-policy-versions",
+      "sources": [
+        "https://developers.openai.com/api/docs/guides/retrieval",
+        "https://developers.openai.com/api/docs/guides/tools-file-search"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

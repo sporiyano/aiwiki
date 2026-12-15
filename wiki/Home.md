@@ -108,6 +108,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Validating structured AI responses before importing records](Validating-structured-AI-responses-before-importing-records.md)
 
+- [Keeping an AI knowledge base aligned with policy versions](Keeping-an-AI-knowledge-base-aligned-with-policy-versions.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
