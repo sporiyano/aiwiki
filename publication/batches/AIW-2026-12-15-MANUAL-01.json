@@ -146,8 +146,15 @@
       "subject": "Business reporting and arithmetic verification",
       "description": "Prepare a small dataset with consistent units and dates.\nCalculate authoritative totals and compare generated explanations.\nDistinguish numerical results from unsupported causal claims.",
       "path": "wiki/Checking-weekly-sales-summaries.md",
-      "wordCount": 366,
-      "topicId": "aiw-checking-weekly-sales-summaries"
+      "wordCount": 3022,
+      "topicId": "aiw-checking-weekly-sales-summaries",
+      "originalWordCount": 366,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Automation",
