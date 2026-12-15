@@ -64,6 +64,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Reviewing AI-generated SQL reports](Reviewing-AI-generated-SQL-reports.md)
 
+- [Coding open-ended customer feedback with AI](Coding-open-ended-customer-feedback-with-AI.md)
+
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)

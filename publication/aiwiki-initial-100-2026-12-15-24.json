@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-24",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 39,
+  "articleCount": 1,
+  "remainingAtCommit": 60,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Coding open-ended customer feedback with AI",
+      "category": "Business Intelligence",
+      "slug": "Coding-open-ended-customer-feedback-with-AI",
+      "path": "wiki/Coding-open-ended-customer-feedback-with-AI.md",
+      "wordCount": 3011,
+      "published": "2026-12-15",
+      "subject": "Qualitative feedback analysis",
+      "description": "Define a codebook for customer comments.\nReview AI classifications against human judgments and source text.\nReport counts with clear denominators and sampling limitations.",
+      "topicId": "aiw-coding-open-ended-customer-feedback-with-ai",
+      "sources": [
+        "https://aapor.org/standards-and-ethics/best-practices/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

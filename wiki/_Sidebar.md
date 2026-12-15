@@ -40,3 +40,4 @@
 - [Administration: Finding meeting times with calendar free and busy data](Finding-meeting-times-with-calendar-free-and-busy-data.md)
 - [E-commerce: Checking product variants in an AI-assisted catalog](Checking-product-variants-in-an-AI-assisted-catalog.md)
 - [Business Intelligence: Reviewing AI-generated SQL reports](Reviewing-AI-generated-SQL-reports.md)
+- [Business Intelligence: Coding open-ended customer feedback with AI](Coding-open-ended-customer-feedback-with-AI.md)
