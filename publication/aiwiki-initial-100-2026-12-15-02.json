@@ -27,9 +27,16 @@
       "category": "Graphics",
       "slug": "Writing-accessible-image-descriptions-with-AI",
       "path": "wiki/Writing-accessible-image-descriptions-with-AI.md",
-      "count": 670,
+      "count": 3120,
       "subject": "Image alternative text and accessibility",
-      "desc": "Explains how image purpose determines suitable alternative text.\nProvides a workflow for drafting and checking image descriptions.\nIncludes product, decorative, functional, and chart examples."
+      "desc": "Explains how image purpose determines suitable alternative text.\nProvides a workflow for drafting and checking image descriptions.\nIncludes product, decorative, functional, and chart examples.",
+      "originalWordCount": 670,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "title": "Reviewing AI-assisted hiring tools for accessibility before use",
