@@ -68,8 +68,15 @@
       "subject": "Market research and evidence comparison",
       "description": "Create a competitor evidence table from public sources.\nSeparate directly observed facts from interpretations.\nUse gaps in the comparison to plan customer research.",
       "path": "wiki/Using-AI-for-competitor-research.md",
-      "wordCount": 383,
-      "topicId": "aiw-using-ai-for-competitor-research"
+      "wordCount": 3021,
+      "topicId": "aiw-using-ai-for-competitor-research",
+      "originalWordCount": 383,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "category": "Sales",
