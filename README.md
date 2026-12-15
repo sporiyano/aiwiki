@@ -85,6 +85,7 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Category | Subject | Available articles |
 | --- | --- | --- |
+| Audio and Video | Product demonstration scripts and accessible recordings. | [Preparing a product demonstration script](wiki/Preparing-a-product-demonstration-script-with-AI.md) |
 | AI Tools | AI account privacy settings and vendor assessment. | [Auditing data controls before using an AI account for business](wiki/Auditing-AI-account-data-controls.md) |
 | Social Media | Review-response workflow and testimonial integrity. | [Using AI to respond to real customer reviews without inventing testimonials](wiki/Using-AI-to-respond-to-real-customer-reviews.md) |
 | Troubleshooting | Claim-by-claim fact verification. | [Checking factual claims in AI drafts against original sources](wiki/Checking-factual-claims-in-AI-drafts.md) |
@@ -97,7 +98,6 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Subject | Planned scope |
 | --- | --- |
-| Audio and Video | Prepare scripts, recordings, demonstrations and instructional material. | [Preparing a product demonstration script](wiki/Preparing-a-product-demonstration-script-with-AI.md) |
 | E-commerce | Improve product descriptions, catalog organization and online customer experiences. |
 | Industries | Apply AI to the needs of specific business sectors. |
 | Prompts | Find reusable instructions organized by business activity. |
