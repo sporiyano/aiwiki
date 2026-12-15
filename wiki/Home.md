@@ -92,6 +92,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Inspecting data quality in Power Query](Inspecting-data-quality-in-Power-Query.md)
 
+- [Checking AI-assisted inventory reorder recommendations](Checking-AI-assisted-inventory-reorder-recommendations.md)
+
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)

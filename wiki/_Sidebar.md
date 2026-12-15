@@ -70,3 +70,4 @@
 - [AI Tools: Reviewing model licenses before business deployment](Reviewing-model-licenses-before-business-deployment.md)
 - [Security: Preparing de-identified examples for AI evaluation](Preparing-de-identified-examples-for-AI-evaluation.md)
 - [Automation: Keeping an AI knowledge base aligned with policy versions](Keeping-an-AI-knowledge-base-aligned-with-policy-versions.md)
+- [Business Intelligence: Checking AI-assisted inventory reorder recommendations](Checking-AI-assisted-inventory-reorder-recommendations.md)

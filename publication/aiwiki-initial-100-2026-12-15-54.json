@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-54",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 69,
+  "articleCount": 1,
+  "remainingAtCommit": 30,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking AI-assisted inventory reorder recommendations",
+      "category": "Business Intelligence",
+      "slug": "Checking-AI-assisted-inventory-reorder-recommendations",
+      "path": "wiki/Checking-AI-assisted-inventory-reorder-recommendations.md",
+      "wordCount": 3019,
+      "published": "2026-12-15",
+      "subject": "Inventory planning review",
+      "description": "Verify stock, demand and lead-time inputs.\nCalculate reorder thresholds and check lot sizes.\nRecord buyer decisions and reconcile open orders.",
+      "topicId": "aiw-checking-ai-assisted-inventory-reorder-recommendations",
+      "sources": [
+        "https://docs.oracle.com/cd/A60725_05/html/comnls/us/inv/roplan.htm",
+        "https://learn.microsoft.com/en-gb/dynamics365/business-central/design-details-planning-parameters"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
