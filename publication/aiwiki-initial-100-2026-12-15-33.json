@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-33",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 48,
+  "articleCount": 1,
+  "remainingAtCommit": 51,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Managing retention of AI-generated business drafts",
+      "category": "Administration",
+      "slug": "Managing-retention-of-AI-generated-business-drafts",
+      "path": "wiki/Managing-retention-of-AI-generated-business-drafts.md",
+      "wordCount": 3062,
+      "published": "2026-12-15",
+      "subject": "Records lifecycle",
+      "description": "Inventory prompts, drafts, approved records and their copies.\nMap approved retention rules to system controls and exceptions.\nVerify disposition outcomes and maintain a dated audit record.",
+      "topicId": "aiw-managing-retention-of-ai-generated-business-drafts",
+      "sources": [
+        "https://learn.microsoft.com/en-us/purview/retention"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

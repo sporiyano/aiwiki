@@ -52,6 +52,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Finding meeting times with calendar free and busy data](Finding-meeting-times-with-calendar-free-and-busy-data.md)
 
+- [Managing retention of AI-generated business drafts](Managing-retention-of-AI-generated-business-drafts.md)
+
 ## Finance
 
 - [Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
