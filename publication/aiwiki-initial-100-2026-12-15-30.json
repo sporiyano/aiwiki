@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-30",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 45,
+  "articleCount": 1,
+  "remainingAtCommit": 54,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking charts generated from business data",
+      "category": "Graphics",
+      "slug": "Checking-charts-generated-from-business-data",
+      "path": "wiki/Checking-charts-generated-from-business-data.md",
+      "wordCount": 3009,
+      "published": "2026-12-15",
+      "subject": "Chart accuracy and accessibility",
+      "description": "Verify chart values, units and transformations against source data.\nReview scales, labels and accessible descriptions.\nCheck the final export and preserve the chart specification.",
+      "topicId": "aiw-checking-charts-generated-from-business-data",
+      "sources": [
+        "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+        "https://www.w3.org/WAI/tutorials/images/complex/"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

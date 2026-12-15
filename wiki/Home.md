@@ -104,6 +104,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Checking accessible PDFs produced from AI drafts](Checking-accessible-PDFs-produced-from-AI-drafts.md)
 
+- [Checking charts generated from business data](Checking-charts-generated-from-business-data.md)
+
 ## HR
 
 - [Reviewing AI-assisted hiring tools for accessibility before use](Reviewing-AI-assisted-hiring-tools-for-accessibility.md)
