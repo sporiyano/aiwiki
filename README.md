@@ -6,9 +6,15 @@ AIWiki is a free reference for business owners, managers, entrepreneurs, indepen
 
 You can start with a single business problem and learn as you go. The articles explain the underlying concepts, what information to prepare, what to ask the AI to do, how to check its work and when a person needs to make the final decision. Use the examples with your own approved business information rather than treating AI-generated results as verified facts.
 
-[Start here](#new-to-ai-start-here) · [Find a business task](#what-do-you-want-to-accomplish) · [Browse subjects](#browse-by-subject) · [Follow a learning path](#learning-paths) · [About-aiwiki](#about-aiwiki)
+[Search articles](#search-aiwiki-articles) · [Start here](#new-to-ai-start-here) · [Find a business task](#what-do-you-want-to-accomplish) · [Browse subjects](#browse-by-subject) · [Follow a learning path](#learning-paths) · [About-aiwiki](#about-aiwiki)
 
 ---
+
+## Search AIWiki articles
+
+**[Search AIWiki articles](https://github.com/search?type=code&q=repo%3Asporiyano%2Faiwiki%20path%3A%2F%5Ewiki%5C%2F.*%5C.md%24%2F%20NOT%20path%3A%2F%5Ewiki%5C%2F(Home%7C_Sidebar)%5C.md%24%2F)**
+
+Open the search page and type your topic after the prefilled filters, leaving the filters in place. For example, enter `invoice`, `customer service` or `prompt`. Results are limited to Markdown articles in AIWiki's `wiki/` directory, excluding the Home and sidebar pages. GitHub requires a free account for full-text search. If you are browsing without an account, use the [subject index](#browse-by-subject) or your browser's Find command (Ctrl+F on Windows, Command+F on macOS) to locate article titles.
 
 ## New to AI? Start here
 
