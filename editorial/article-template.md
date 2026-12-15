@@ -54,3 +54,5 @@
 [Optional additional official resources.]
 
 <!-- Figure convention: Figure N. Descriptive caption. Credit/source/license; include useful alt text and text equivalents for diagrams. Never publish placeholders. Adapt or omit sections that do not apply. -->
+
+<!-- Mandatory prepublication review: editorial/prose-quality-standard.md and editorial/quality-checklist.md. Remove all editorial placeholders from the published article. -->
