@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-19",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 34,
+  "articleCount": 1,
+  "remainingAtCommit": 65,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Estimating token usage for an AI workflow",
+      "category": "Finance",
+      "slug": "Estimating-token-usage-for-an-AI-workflow",
+      "path": "wiki/Estimating-token-usage-for-an-AI-workflow.md",
+      "wordCount": 3007,
+      "published": "2026-12-15",
+      "subject": "AI usage budgeting",
+      "description": "Measure request usage, estimate costs with dated rates and reconcile actual provider charges.",
+      "topicId": "aiw-estimating-token-usage-for-an-ai-workflow",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/tokens",
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

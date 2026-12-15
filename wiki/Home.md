@@ -50,6 +50,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Building a weekly cash flow forecast for an AI-assisted business](Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md)
 
+- [Estimating token usage for an AI workflow](Estimating-token-usage-for-an-AI-workflow.md)
+
 ## Business Intelligence
 
 - [Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)
