@@ -33,3 +33,4 @@
 - [Automation: Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
 - [Working with AI: Reviewing AI translations for customer instructions](Reviewing-AI-translations-for-customer-instructions.md)
 - [Audio and Video: Reviewing automatic captions for business videos](Reviewing-automatic-captions-for-business-videos.md)
+- [Business Intelligence: Testing hybrid search for a business knowledge base](Testing-hybrid-search-for-a-business-knowledge-base.md)

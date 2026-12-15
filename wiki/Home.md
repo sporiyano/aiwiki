@@ -56,6 +56,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Validating spreadsheet entries before using them in AI summaries](Validating-spreadsheet-entries-before-AI-summaries.md)
 
+- [Testing hybrid search for a business knowledge base](Testing-hybrid-search-for-a-business-knowledge-base.md)
+
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)

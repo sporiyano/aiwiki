@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-17",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 32,
+  "articleCount": 1,
+  "remainingAtCommit": 67,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Testing hybrid search for a business knowledge base",
+      "category": "Business Intelligence",
+      "slug": "Testing-hybrid-search-for-a-business-knowledge-base",
+      "path": "wiki/Testing-hybrid-search-for-a-business-knowledge-base.md",
+      "wordCount": 3002,
+      "published": "2026-12-15",
+      "subject": "Search relevance evaluation",
+      "description": "Compare keyword, vector and hybrid search with traceable test cases and inspect ranking failures.",
+      "topicId": "aiw-testing-hybrid-search-for-a-business-knowledge-base",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+        "https://docs.cloud.google.com/gemini/platform/models/embeddings/task-types"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
