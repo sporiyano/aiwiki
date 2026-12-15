@@ -62,6 +62,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Testing hybrid search for a business knowledge base](Testing-hybrid-search-for-a-business-knowledge-base.md)
 
+- [Reviewing AI-generated SQL reports](Reviewing-AI-generated-SQL-reports.md)
+
 ## Automation
 
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)

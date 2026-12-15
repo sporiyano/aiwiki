@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-23",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 38,
+  "articleCount": 1,
+  "remainingAtCommit": 61,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing AI-generated SQL reports",
+      "category": "Business Intelligence",
+      "slug": "Reviewing-AI-generated-SQL-reports",
+      "path": "wiki/Reviewing-AI-generated-SQL-reports.md",
+      "wordCount": 3064,
+      "published": "2026-12-15",
+      "subject": "SQL report validation",
+      "description": "Review generated queries for scope, correct aggregation and reproducible results before releasing reports.",
+      "topicId": "aiw-reviewing-ai-generated-sql-reports",
+      "sources": [
+        "https://www.postgresql.org/docs/current/using-explain.html",
+        "https://www.postgresql.org/docs/current/transaction-iso.html"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
