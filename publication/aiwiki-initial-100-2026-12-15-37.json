@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-37",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 52,
+  "articleCount": 1,
+  "remainingAtCommit": 47,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking AI-generated Excel formulas",
+      "category": "Automation",
+      "slug": "Checking-AI-generated-Excel-formulas",
+      "path": "wiki/Checking-AI-generated-Excel-formulas.md",
+      "wordCount": 3033,
+      "published": "2026-12-15",
+      "subject": "Spreadsheet formula review",
+      "description": "Review AI-generated formulas against business rules.\nTest dates, lookups and copied references.\nPreserve evidence for workbook approval.",
+      "topicId": "aiw-checking-ai-generated-excel-formulas",
+      "sources": [
+        "https://support.microsoft.com/en-us/excel/functions/sumifs-function",
+        "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

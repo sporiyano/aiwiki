@@ -84,6 +84,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Validating structured AI output before import](Validating-structured-AI-output-before-import.md)
 
+- [Checking AI-generated Excel formulas](Checking-AI-generated-Excel-formulas.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)

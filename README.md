@@ -79,7 +79,7 @@ The categories below describe the library's scope. Links lead to articles alread
 | Category | What you will learn | Available articles |
 | --- | --- | --- |
 | Security | Decide what information may be shared with an AI service and reduce confidentiality risks. |[Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md) · [Using fictional customer records to test AI workflows](wiki/Using-fictional-customer-records-to-test-AI-workflows.md) · [Handling suspicious email reports in Microsoft 365](wiki/Handling-suspicious-email-reports-in-Microsoft-365.md) · [Checking document permissions in AI search](wiki/Checking-document-permissions-in-AI-search.md) · [Testing Power BI row-level security for business reports](wiki/Testing-Power-BI-row-level-security-for-business-reports.md) |
-| Automation | Design repeatable processes with controls, review checkpoints and human approval. |[Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md) · [Verifying webhook deliveries in AI workflows](wiki/Verifying-webhook-deliveries-in-AI-workflows.md) · [Validating structured AI output before import](wiki/Validating-structured-AI-output-before-import.md) |
+| Automation | Design repeatable processes with controls, review checkpoints and human approval. |[Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md) · [Verifying webhook deliveries in AI workflows](wiki/Verifying-webhook-deliveries-in-AI-workflows.md) · [Validating structured AI output before import](wiki/Validating-structured-AI-output-before-import.md) · [Checking AI-generated Excel formulas](wiki/Checking-AI-generated-Excel-formulas.md) |
 
 ### More practical articles
 

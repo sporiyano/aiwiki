@@ -53,3 +53,4 @@
 - [Glossary: Understanding embeddings and vector similarity](Understanding-embeddings-and-vector-similarity.md)
 - [AI Tools: Testing sampling settings in text generation](Testing-sampling-settings-in-text-generation.md)
 - [Working with AI: Choosing between prompting, retrieval and fine-tuning](Choosing-between-prompting-retrieval-and-fine-tuning.md)
+- [Automation: Checking AI-generated Excel formulas](Checking-AI-generated-Excel-formulas.md)
