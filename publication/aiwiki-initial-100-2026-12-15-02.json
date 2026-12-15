@@ -36,9 +36,16 @@
       "category": "HR",
       "slug": "Reviewing-AI-assisted-hiring-tools-for-accessibility",
       "path": "wiki/Reviewing-AI-assisted-hiring-tools-for-accessibility.md",
-      "count": 671,
+      "count": 3024,
       "subject": "Accessible hiring and human oversight",
-      "desc": "Explains how AI assessments can exclude qualified applicants.\nProvides a predeployment checklist using fictional test candidates.\nDescribes accommodation channels and limits on automated decisions."
+      "desc": "Explains how AI assessments can exclude qualified applicants.\nProvides a predeployment checklist using fictional test candidates.\nDescribes accommodation channels and limits on automated decisions.",
+      "originalWordCount": 671,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     },
     {
       "title": "Keeping a rights register for AI-assisted creative work",
