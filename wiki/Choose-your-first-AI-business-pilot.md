@@ -183,6 +183,61 @@ Give the task owner a concise account of the tested scope and the decision. Incl
 
 When the business adopts a procedure, identify where staff can report a problem. A report should name the task, source version and observed discrepancy. The owner can then reproduce the problem using an authorized working copy or a fictional substitute. Record the outcome of the investigation and any change to the procedure.
 
+
+## Record an executable pilot specification
+
+Before staff open an assistant, write a one-page specification that another authorized employee can follow without asking the project sponsor to interpret it. Give the trial a descriptive identifier, name the business process, identify its owner, and record the dates when the existing process and assisted process will be measured. Define the intended output as a concrete business artifact, such as a draft weekly sales narrative, rather than an abstract objective such as improved efficiency. Specify where the approved source data originates and who can confirm that it is current. A source that cannot be traced to an owner should not become the factual basis for a customer-facing output.
+
+Document the boundaries of the pilot. State which business units, products, dates and record types are included. Exclude records that require unapproved disclosure or that the reviewer cannot independently check. Identify the assistant service and account authorized for the trial, without recording passwords or access tokens in the specification. Assign separate roles for source preparation, output review and final release when staffing permits. In a very small business one person may hold multiple roles, but the approval decision should still be explicit and recorded.
+
+Specify what happens when the assistant cannot complete a task. A usable fallback might be to prepare the weekly report manually using the existing spreadsheet and template. Record the circumstances that trigger fallback: missing source data, unavailable service, unexpected disclosure, an unverified total or a reviewer who cannot establish the accuracy of a claim. Set a maximum time allowed for investigating an individual failure. Without that limit, a nominally faster drafting process can consume substantial staff time on exceptions.
+
+For a fictional bicycle shop, the specification could identify weekly sales reporting as the pilot process. The source is a manager-approved export of sales totals grouped by product category, with returns recorded separately. The output is a draft narrative for the owner, reviewed against the original export before circulation. The pilot excludes customer names, payment details, supplier contract prices and forecasts. A missing category total triggers manual reporting for that week. This scenario is illustrative; its procedures and results have not been tested at an actual shop.
+
+## Write instructions that can be checked
+
+An effective trial instruction tells the assistant exactly which facts it may use, which decisions it must leave to staff, and how to handle uncertainty. The following example is intended for an approved assistant that accepts pasted text. Adapt field names to the source record and remove any fields the organization has not authorized for the service. Do not paste actual confidential business records into a personal account merely to follow an example.
+
+> Prepare a weekly sales briefing for the reporting period shown in the source table. Use only the supplied figures. Identify the period, the units and the totals for each category. Report returns separately. Calculate differences only when both comparison periods are present and comparable. If a field is missing, state which field is missing and do not estimate it. Do not invent causes, promotions, customer behavior or business recommendations. Present a short narrative followed by a table of figures and a list of items requiring manager review. Mark any interpretation that requires evidence outside the supplied records as unverified.
+
+A reviewer should examine the resulting briefing line by line. Check that the reporting period matches the export and that category labels have not been renamed in a way that changes their meaning. Recalculate totals independently with the spreadsheet's existing formulas or an approved calculator. Confirm that returns are not silently subtracted twice. If the assistant reports a percentage change, inspect the denominator and verify that the periods use comparable business days. Reject a conclusion that implies causation without a documented basis.
+
+When the output contains an error, classify it before editing the prompt. A wrong arithmetic result requires independent calculation and possibly a narrower instruction. A fabricated reason for increased sales requires a restriction on unsupported interpretation. A missing category may indicate that the source packet was incomplete. Keep these causes distinct in the issue log. Changing a prompt without identifying the cause can conceal an unreliable input process.
+
+If the assistant repeatedly changes field names, provide an explicit output schema in ordinary language: period, category, current total, comparison total, calculated difference and reviewer note. Ask it to preserve source labels exactly. A table can make omissions easier to detect, but its presence does not establish correctness. The manager must still compare each cell with the approved source.
+
+## Calculate the decision using complete costs
+
+Evaluate staff effort in minutes before assigning a monetary value. For each completed item, add the time spent locating the source, preparing the working copy, entering instructions, checking the draft, correcting errors and filing the approved result. Measure the same boundaries for the existing procedure. If one method includes preparation time and the other excludes it, the comparison is not meaningful.
+
+Suppose a fictional office prepares forty summaries per month. The manual procedure averages eighteen minutes per summary. The assisted procedure averages twelve minutes, including review and corrections. The observed difference is six minutes per item, or 240 minutes across forty items. Four hours of available staff capacity is not automatically four hours of payroll savings. Staff may use that time for other duties while total wages remain unchanged. Record the actual subscription charge, setup time, training effort and any additional review obligations separately.
+
+For illustration, assume the office spends five hours preparing the pilot and pays a hypothetical additional service cost of twenty dollars for the month. The first month's measured staff time reduction is four hours, but five hours of setup effort were incurred. On time alone, the trial has not recovered its initial preparation effort during that month. A second month might produce a different result, provided the process, workload and error rates remain comparable. Do not extrapolate a short trial into annual savings without recording the assumptions and uncertainty.
+
+Quality can outweigh small time differences. If the manual process produced no material numerical errors in the measured sample while the assisted process produced two that reviewers caught, the owner needs to decide whether the additional verification burden is acceptable. If an error escapes review and reaches a customer or financial record, record its consequences and consider stopping the pilot. A simple average time calculation cannot represent that exposure.
+
+## Test exception handling before wider use
+
+Prepare a controlled set of fictional test cases representing situations the ordinary workflow is likely to encounter. Include a missing sales category, a duplicate row, a changed reporting period, a negative adjustment, an unusually large return and a source file with ambiguous units. These cases test whether the procedure identifies uncertainty; they do not establish how a particular AI model will behave until the organization actually performs the test and records the results.
+
+For each case, write the expected reviewer action before submitting it. A missing category should produce an explicit missing-data note, not a zero. A duplicate row should trigger a check against the source system before any total is approved. A change from calendar weeks to trading weeks should be disclosed because the reporting periods may not be comparable. Negative adjustments should retain their sign and business meaning. An amount with unspecified currency should not acquire an invented currency symbol.
+
+Keep the expected outcome, actual output, reviewer decision and corrective action together. If the model produces a plausible but unsupported answer, mark the test as failed even when the formatting is excellent. Repeating a failed test after changing instructions is useful, but retain the earlier result. The record should show whether a correction improved the outcome or merely shifted the error elsewhere.
+
+Ask a second authorized employee to inspect the instructions and review a sample without guidance from the person who designed the trial. Record each question they must ask to finish the work. An unclear source location, missing approval threshold or unexplained field name is a documentation defect. Correct the procedure and repeat the handoff exercise before declaring it ready for ordinary operations.
+
+## Control changes after adoption
+
+A pilot result applies to the service, account configuration, source format and task definition that were evaluated. Record those dependencies in the operating procedure. A new model version, changed account retention setting, connected application, revised sales export or new staff role may change the risk or accuracy of the process. The owner should decide which changes require a targeted retest and which require a full new pilot.
+
+Maintain a compact change log with the date, change description, affected control, person approving the change and verification result. If the source spreadsheet gains a new column for refunds, check whether the prompt and reviewer checklist still distinguish refunds from sales returns. If the service begins accepting files directly, confirm the permitted data classification and access settings before replacing a sanitized pasted table with an uploaded workbook.
+
+Set a periodic review interval proportionate to the consequences of errors. For a low-risk internal draft, a manager might review a sample of accepted outputs and all reported exceptions. A workflow that influences financial decisions or customer commitments needs more stringent oversight. The interval is an internal policy decision; no universal number of days guarantees safe operation. Document who can suspend the workflow and how employees return to the manual procedure.
+
+Preserve enough evidence to explain a business decision without retaining unnecessary copies of sensitive inputs. A source-system identifier, approved output, reviewer decision and issue classification may suffice, depending on organizational policy. Apply the organization's retention schedule and access controls. Do not store customer information in an unrestricted prompt library or use completed business records as training examples without authorization.
+
+A controlled first project ends with an operational decision supported by actual measurements. Continue only within the tested scope, with named owners and a functioning fallback. If the trial reveals unreliable records, excessive review effort or unacceptable disclosure risk, correct those conditions before extending the process. The resulting decision should identify what the business observed, what remains uncertain and which event will trigger the next review.
+
 ## See also
 
 - [Writing a reusable prompt](Writing-a-reusable-task-prompt.md)
