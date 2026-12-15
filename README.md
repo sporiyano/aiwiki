@@ -1,64 +1,122 @@
-# AI for Small Business
+# AIWiki — AI for Small Business
 
-A practical, vendor-neutral reference for small-business owners, managers, entrepreneurs, independent professionals and staff. Learn how to use AI in everyday business work without programming, with examples, step-by-step procedures, security guidance and verified sources.
+**A practical guide to using artificial intelligence at work, without needing to be a programmer.**
 
-## Article index
+AIWiki is a free reference for business owners, managers, entrepreneurs, independent professionals and employees. It covers everyday uses of AI, from writing a customer email to analyzing sales figures and organizing business processes. The guidance works with tools such as ChatGPT, Claude and Gemini wherever their capabilities overlap, and explains differences when a particular feature or subscription is required.
 
-## Getting Started
+You can start with a single business problem and learn as you go. The articles explain the underlying concepts, what information to prepare, what to ask the AI to do, how to check its work and when a person needs to make the final decision. Use the examples with your own approved business information rather than treating AI-generated results as verified facts.
 
-- [Choosing a first AI project for a small business](wiki/Choose-your-first-AI-business-pilot.md)
+[Start here](#new-to-ai-start-here) · [Find a business task](#what-do-you-want-to-accomplish) · [Browse subjects](#browse-by-subject) · [Follow a learning path](#learning-paths) · [About-aiwiki](#about-aiwiki)
 
-## Working with AI
+---
 
-- [Writing a reusable AI prompt for routine business work](wiki/Writing-a-reusable-task-prompt.md)
+## New to AI? Start here
 
-## Security
+You do not need to buy software, write code or connect AI to your company systems to begin. Start with a small, low-risk task using information you are permitted to share. An AI assistant can produce a first draft or organize information, but you remain responsible for checking the result.
 
-- [Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md)
+| Step | What to learn | Start reading |
+| --- | --- | --- |
+| 1 | Select a manageable business task and decide how to measure improvement. | [Choose your first AI project](wiki/Choose-your-first-AI-business-pilot.md) |
+| 2 | Tell an AI assistant what you need, what context matters and what the answer should contain. | [Write reusable instructions (prompts)](wiki/Writing-a-reusable-task-prompt.md) |
+| 3 | Decide which information is safe to share and which should stay within your business. | [Protect business information](wiki/Deciding-what-business-data-to-share-with-AI.md) |
+| 4 | Compare the AI's output against actual records and correct mistakes before using it. | [Check an AI-generated sales summary](wiki/Checking-weekly-sales-summaries.md) |
+| 5 | Establish human approval before an AI-assisted process takes consequential actions. | [Build approval checkpoints](wiki/Approval-gates-for-AI-workflows.md) |
 
-## Marketing
+> **Before you begin:** Do not upload customer records, passwords, payment details, employee information or confidential documents unless your organization has authorized the service and established appropriate safeguards. Check important facts and figures against the original records.
 
-- [Using AI to organize small-business competitor research](wiki/Using-AI-for-competitor-research.md)
+## What do you want to accomplish?
 
-## Sales
+Choose the task closest to your immediate problem. Each link leads to an existing article with practical guidance.
 
-- [Drafting sales follow-ups from verified customer notes](wiki/Drafting-sales-follow-ups-with-AI.md)
-
-## Customer Service
-
-- [Drafting customer service answers from approved policy documents](wiki/Drafting-customer-service-answers-from-policy.md)
-
-## Administration
-
-- [Turning meeting notes into an accountable action register](wiki/Turning-meeting-notes-into-action-items.md)
-
-## Finance
-
-- [Using AI to organize invoice exceptions without authorizing payments](wiki/Checking-invoice-exceptions-with-AI.md)
-
-## Business Intelligence
-
-- [Checking AI-assisted weekly sales summaries against spreadsheet totals](wiki/Checking-weekly-sales-summaries.md)
-
-## Automation
-
-- [Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md)
-
-## Suggested reading paths
-
-| Goal | Read in order |
+| I want to… | Read this |
 | --- | --- |
-| Start using AI | [Choose a first pilot](wiki/Choose-your-first-AI-business-pilot.md) → [Write reusable prompts](wiki/Writing-a-reusable-task-prompt.md) → [Decide what data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
-| Improve customer operations | [Sales follow-ups](wiki/Drafting-sales-follow-ups-with-AI.md) → [Customer service answers](wiki/Drafting-customer-service-answers-from-policy.md) |
-| Improve internal operations | [Meeting action items](wiki/Turning-meeting-notes-into-action-items.md) → [Invoice exceptions](wiki/Checking-invoice-exceptions-with-AI.md) → [Weekly sales summaries](wiki/Checking-weekly-sales-summaries.md) → [Approval gates](wiki/Approval-gates-for-AI-workflows.md) |
+| Find a useful first project without wasting money | [Choosing a first AI project](wiki/Choose-your-first-AI-business-pilot.md) |
+| Get more consistent answers from ChatGPT, Claude or Gemini | [Writing a reusable AI prompt](wiki/Writing-a-reusable-task-prompt.md) |
+| Research competitors and organize my findings | [Using AI for competitor research](wiki/Using-AI-for-competitor-research.md) |
+| Write follow-up messages to prospective customers | [Drafting sales follow-ups](wiki/Drafting-sales-follow-ups-with-AI.md) |
+| Answer common customer questions using company policies | [Drafting customer service answers](wiki/Drafting-customer-service-answers-from-policy.md) |
+| Turn meeting notes into assigned tasks | [Creating an action register](wiki/Turning-meeting-notes-into-action-items.md) |
+| Identify invoices that require investigation | [Checking invoice exceptions](wiki/Checking-invoice-exceptions-with-AI.md) |
+| Understand weekly sales figures without accepting incorrect totals | [Checking weekly sales summaries](wiki/Checking-weekly-sales-summaries.md) |
+| Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
+| Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
-## Browse and editorial standards
+## Browse by subject
 
-- [Complete article directory](wiki/)
-- [Category index](wiki/Home.md)
+The categories below describe the library's scope. Links lead to articles already published; categories awaiting their first articles are listed separately.
+
+### AI fundamentals and everyday skills
+
+| Category | What you will learn | Available articles |
+| --- | --- | --- |
+| Getting Started | Choose a business problem, assess suitability and measure the result of a pilot. | [Choosing a first AI project for a small business](wiki/Choose-your-first-AI-business-pilot.md) |
+| Working with AI | Write clear instructions, supply useful context and produce consistent outputs. | [Writing a reusable AI prompt for routine business work](wiki/Writing-a-reusable-task-prompt.md) |
+
+### Customers, sales and marketing
+
+| Category | What you will learn | Available articles |
+| --- | --- | --- |
+| Marketing | Collect evidence about markets and competitors, and turn it into usable research. | [Using AI to organize small-business competitor research](wiki/Using-AI-for-competitor-research.md) |
+| Sales | Prepare accurate customer communications using verified information. | [Drafting sales follow-ups from verified customer notes](wiki/Drafting-sales-follow-ups-with-AI.md) |
+| Customer Service | Draft consistent responses based on approved policies and escalate exceptions. | [Drafting customer service answers from approved policy documents](wiki/Drafting-customer-service-answers-from-policy.md) |
+
+### Running the business
+
+| Category | What you will learn | Available articles |
+| --- | --- | --- |
+| Administration | Organize everyday office work, assign responsibilities and track follow-up. | [Turning meeting notes into an accountable action register](wiki/Turning-meeting-notes-into-action-items.md) |
+| Finance | Review financial information and identify discrepancies without delegating payment authority. | [Using AI to organize invoice exceptions without authorizing payments](wiki/Checking-invoice-exceptions-with-AI.md) |
+| Business Intelligence | Interpret business data, check calculations and turn records into useful reports. | [Checking AI-assisted weekly sales summaries against spreadsheet totals](wiki/Checking-weekly-sales-summaries.md) |
+
+### Safe and reliable business automation
+
+| Category | What you will learn | Available articles |
+| --- | --- | --- |
+| Security | Decide what information may be shared with an AI service and reduce confidentiality risks. | [Deciding what business information can enter an AI service](wiki/Deciding-what-business-data-to-share-with-AI.md) |
+| Automation | Design repeatable processes with controls, review checkpoints and human approval. | [Designing human approval gates for routine AI workflows](wiki/Approval-gates-for-AI-workflows.md) |
+
+### Additional subjects in development
+
+| Subject | Planned scope |
+| --- | --- |
+| AI Tools | Select and compare assistants, features and subscriptions. |
+| Social Media | Plan content, prepare posts and evaluate engagement. |
+| HR | Support routine staffing, onboarding and training with appropriate safeguards. |
+| Growth | Evaluate opportunities and test improvements to business operations. |
+| Graphics | Create and edit visual assets for business communications. |
+| Audio and Video | Prepare scripts, recordings, demonstrations and instructional material. |
+| E-commerce | Improve product descriptions, catalog organization and online customer experiences. |
+| Industries | Apply AI to the needs of specific business sectors. |
+| Prompts | Find reusable instructions organized by business activity. |
+| Templates | Adapt worksheets, checklists and repeatable procedures. |
+| Troubleshooting | Diagnose inaccurate, incomplete or inconsistent AI responses. |
+| Glossary | Look up unfamiliar AI and business technology terms. |
+
+These subjects do not yet have published entries in the current index. They will receive article links as material becomes available.
+
+## Learning paths
+
+| If you are… | Suggested reading order |
+| --- | --- |
+| A business owner exploring AI for the first time | [First project](wiki/Choose-your-first-AI-business-pilot.md) → [Reusable prompts](wiki/Writing-a-reusable-task-prompt.md) → [Data protection](wiki/Deciding-what-business-data-to-share-with-AI.md) |
+| A marketing or sales professional | [Competitor research](wiki/Using-AI-for-competitor-research.md) → [Sales follow-ups](wiki/Drafting-sales-follow-ups-with-AI.md) |
+| A customer service manager | [Approved-policy responses](wiki/Drafting-customer-service-answers-from-policy.md) → [Approval gates](wiki/Approval-gates-for-AI-workflows.md) |
+| An office or operations manager | [Meeting action items](wiki/Turning-meeting-notes-into-action-items.md) → [Approval gates](wiki/Approval-gates-for-AI-workflows.md) |
+| A business owner managing financial records | [Invoice exceptions](wiki/Checking-invoice-exceptions-with-AI.md) → [Sales summary checks](wiki/Checking-weekly-sales-summaries.md) |
+
+## Finding and using information
+
+You can use this homepage without a GitHub account. Select an article link to read it in your browser, and use your browser's Back button to return. To locate a particular phrase on this page, press Ctrl+F on Windows or Command+F on macOS; the [complete article directory](wiki/) and [category index](wiki/Home.md) offer additional ways to browse.
+
+Examples and prompts are intended for adaptation to your own business. Check the prerequisites, product limitations and sources in the article before following a procedure. For decisions involving money, employment, legal obligations or personal information, retain qualified human review.
+
+## About AIWiki
+
+AIWiki is a practical, vendor-neutral educational reference written in Sean Oriyano's technical teaching voice. Its editorial standards require accurate sources, clear explanations, meaningful examples, accessible visuals where appropriate, and safeguards proportionate to the business activity. Product-specific instructions must distinguish documented capabilities from hands-on testing.
+
+The library is maintained through ongoing publication and scheduled reviews of existing articles. AI tools, prices and interfaces can change, so consult the dated references within individual articles. The following documents explain how the library is researched, written and reviewed.
+
 - [Editorial style guide](editorial/style-guide.md)
 - [Article template](editorial/article-template.md)
 - [Publication quality checklist](editorial/quality-checklist.md)
 - [Prose quality and editorial review](editorial/prose-quality-standard.md)
-
-Articles are published as Markdown on this public repository's main branch. GitHub renders the pages directly. AI products and subscription terms change; consult the dated sources and limitations in each article before applying its instructions.
