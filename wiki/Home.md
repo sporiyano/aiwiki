@@ -112,6 +112,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Drafting accurate online product descriptions with AI](Drafting-accurate-online-product-descriptions-with-AI.md)
 
+- [Checking product variants in an AI-assisted catalog](Checking-product-variants-in-an-AI-assisted-catalog.md)
+
 ## Industries
 
 - [Reviewing inventory reorder suggestions with AI](Reviewing-inventory-reorder-suggestions-with-AI.md)

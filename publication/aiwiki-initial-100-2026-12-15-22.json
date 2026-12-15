@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-22",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 37,
+  "articleCount": 1,
+  "remainingAtCommit": 62,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking product variants in an AI-assisted catalog",
+      "category": "E-commerce",
+      "slug": "Checking-product-variants-in-an-AI-assisted-catalog",
+      "path": "wiki/Checking-product-variants-in-an-AI-assisted-catalog.md",
+      "wordCount": 3018,
+      "published": "2026-12-15",
+      "subject": "Product feed validation",
+      "description": "Map sellable variants, verify catalog attributes and reconcile destination processing results.",
+      "topicId": "aiw-checking-product-variants-in-an-ai-assisted-catalog",
+      "sources": [
+        "https://support.google.com/merchants/answer/6324507",
+        "https://support.google.com/merchants/answer/7052112"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
