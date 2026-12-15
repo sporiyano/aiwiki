@@ -22,6 +22,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Checking document permissions in AI search](Checking-document-permissions-in-AI-search.md)
 
+- [Testing Power BI row-level security for business reports](Testing-Power-BI-row-level-security-for-business-reports.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)

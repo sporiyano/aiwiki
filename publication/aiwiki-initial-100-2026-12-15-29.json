@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-29",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 44,
+  "articleCount": 1,
+  "remainingAtCommit": 55,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Testing Power BI row-level security for business reports",
+      "category": "Security",
+      "slug": "Testing-Power-BI-row-level-security-for-business-reports",
+      "path": "wiki/Testing-Power-BI-row-level-security-for-business-reports.md",
+      "wordCount": 3007,
+      "published": "2026-12-15",
+      "subject": "Report access controls",
+      "description": "Define viewer access and test model roles with fictional rows.\nVerify effective workspace permissions and report paths.\nRetest assignments and record evidence after changes.",
+      "topicId": "aiw-testing-power-bi-row-level-security-for-business-reports",
+      "sources": [
+        "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

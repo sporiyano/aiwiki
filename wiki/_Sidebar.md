@@ -45,3 +45,4 @@
 - [Prompts: Testing prompt changes before release](Testing-prompt-changes-before-release.md)
 - [Audio and Video: Reviewing synthetic narration for technical training](Reviewing-synthetic-narration-for-technical-training.md)
 - [Growth: Comparing customer retention by acquisition cohort](Comparing-customer-retention-by-acquisition-cohort.md)
+- [Security: Testing Power BI row-level security for business reports](Testing-Power-BI-row-level-security-for-business-reports.md)
