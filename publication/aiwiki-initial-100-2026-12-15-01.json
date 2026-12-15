@@ -36,9 +36,16 @@
       "category": "Troubleshooting",
       "slug": "Checking-factual-claims-in-AI-drafts",
       "path": "wiki/Checking-factual-claims-in-AI-drafts.md",
-      "count": 658,
+      "count": 3075,
       "subject": "Claim-by-claim fact verification",
-      "desc": "Explains why polished AI prose can contain false information.\nDemonstrates a claim ledger and verification procedure for business documents.\nDefines review outcomes and a stop condition for unsupported claims."
+      "desc": "Explains why polished AI prose can contain false information.\nDemonstrates a claim ledger and verification procedure for business documents.\nDefines review outcomes and a stop condition for unsupported claims.",
+      "originalWordCount": 658,
+      "remediation": {
+        "date": "2026-12-15",
+        "status": "source-revision-verified",
+        "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+        "publicWikiRendering": "not verified"
+      }
     }
   ]
 }
