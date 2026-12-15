@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-56",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 71,
+  "articleCount": 1,
+  "remainingAtCommit": 28,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Checking CSV exports for spreadsheet formula injection",
+      "category": "Security",
+      "slug": "Checking-CSV-exports-for-spreadsheet-formula-injection",
+      "path": "wiki/Checking-CSV-exports-for-spreadsheet-formula-injection.md",
+      "wordCount": 3004,
+      "published": "2026-12-15",
+      "subject": "CSV export security",
+      "description": "Review untrusted fields and export types.\nTest literal text in supported spreadsheet workflows.\nVerify mitigations and data fidelity.",
+      "topicId": "aiw-checking-csv-exports-for-spreadsheet-formula-injection",
+      "sources": [
+        "https://community.owasp.org/attacks/CSV_Injection",
+        "https://www.rfc-editor.org/rfc/rfc4180"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

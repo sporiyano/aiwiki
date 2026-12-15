@@ -30,6 +30,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Preparing de-identified examples for AI evaluation](Preparing-de-identified-examples-for-AI-evaluation.md)
 
+- [Checking CSV exports for spreadsheet formula injection](Checking-CSV-exports-for-spreadsheet-formula-injection.md)
+
 ## Marketing
 
 - [Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
