@@ -40,6 +40,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
 
+- [Building a weekly cash flow forecast for an AI-assisted business](Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md)
+
 ## Business Intelligence
 
 - [Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)

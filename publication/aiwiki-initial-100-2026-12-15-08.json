@@ -1,0 +1,27 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-08",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 23,
+  "articleCount": 1,
+  "remainingAtCommit": 76,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Building a weekly cash flow forecast for an AI-assisted business",
+      "category": "Finance",
+      "slug": "Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business",
+      "path": "wiki/Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md",
+      "wordCount": 3029,
+      "published": "2026-12-15",
+      "subject": "Cash flow forecasting",
+      "description": "Build and reconcile a weekly cash forecast, test payment timing and review AI-assisted observations.",
+      "topicId": "aiw-building-a-weekly-cash-flow-forecast-for-an-ai-assisted-business",
+      "sources": [
+        "https://www.sba.gov/counseling/manage-your-business/",
+        "https://quickbooks.intuit.com/learn-support/en-us/help-article/budget-and-planning/create-manage-cash-flow-projections-quickbooks-online/L5H72vJ7D_US_en_US"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}
