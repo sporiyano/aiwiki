@@ -1,0 +1,24 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-03",
+  "requestedTotal": 100,
+  "baseline": 17,
+  "articleCount": 1,
+  "remainingAtCommit": 82,
+  "review": "Source documentation and prose reviewed. No hands-on product or public wiki rendering test performed.",
+  "articles": [
+    {
+      "title": "Preparing a product demonstration script with an AI assistant",
+      "category": "Audio and Video",
+      "slug": "Preparing-a-product-demonstration-script-with-AI",
+      "path": "wiki/Preparing-a-product-demonstration-script-with-AI.md",
+      "wordCount": 3113,
+      "published": "2026-12-15",
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata",
+      "subject": "Verified product demonstration scripts and accessible media",
+      "sources": [
+        "https://www.w3.org/WAI/media/av/captions/",
+        "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+      ]
+    }
+  ]
+}

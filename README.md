@@ -97,13 +97,13 @@ The categories below describe the library's scope. Links lead to articles alread
 
 | Subject | Planned scope |
 | --- | --- |
-| Audio and Video | Prepare scripts, recordings, demonstrations and instructional material. |
+| Audio and Video | Prepare scripts, recordings, demonstrations and instructional material. | [Preparing a product demonstration script](wiki/Preparing-a-product-demonstration-script-with-AI.md) |
 | E-commerce | Improve product descriptions, catalog organization and online customer experiences. |
 | Industries | Apply AI to the needs of specific business sectors. |
 | Prompts | Find reusable instructions organized by business activity. |
 | Glossary | Look up unfamiliar AI and business technology terms. |
 
-The remaining subjects listed above await their first published entries in the current index. They will receive article links as material becomes available.
+Additional subjects receive article links as material becomes available.
 
 ## Learning paths
 

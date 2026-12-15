@@ -69,3 +69,7 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Templates
 
 - [Keeping a rights register for AI-assisted creative work](Keeping-a-rights-register-for-AI-assisted-creative-work.md)
+
+## Audio and Video
+
+- [Preparing a product demonstration script with an AI assistant](Preparing-a-product-demonstration-script-with-AI.md)
