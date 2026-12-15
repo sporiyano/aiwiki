@@ -1,0 +1,28 @@
+{
+  "batch": "aiwiki-initial-100-2026-12-15-39",
+  "operationKey": "aiwiki-initial-100-2026-12-15",
+  "requestedTotal": 100,
+  "baseline": 54,
+  "articleCount": 1,
+  "remainingAtCommit": 45,
+  "review": "Documentation-based source and prose review. Browser rendering not independently tested.",
+  "articles": [
+    {
+      "title": "Reviewing webhook deliveries in a business integration",
+      "category": "Automation",
+      "slug": "Reviewing-webhook-deliveries-in-a-business-integration",
+      "path": "wiki/Reviewing-webhook-deliveries-in-a-business-integration.md",
+      "wordCount": 3049,
+      "published": "2026-12-15",
+      "subject": "Webhook delivery review",
+      "description": "Trace notifications through business operations.\nCheck authentication, retries and ordering.\nReconcile failed deliveries before recovery.",
+      "topicId": "aiw-reviewing-webhook-deliveries-in-a-business-integration",
+      "sources": [
+        "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks",
+        "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+        "https://docs.github.com/en/webhooks/testing-and-troubleshooting-webhooks/troubleshooting-webhooks"
+      ],
+      "countMethod": "Body paragraphs only; excludes headings, tables, lists, navigation, references and metadata"
+    }
+  ]
+}

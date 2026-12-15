@@ -88,6 +88,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 - [Checking AI-generated Excel formulas](Checking-AI-generated-Excel-formulas.md)
 
+- [Reviewing webhook deliveries in a business integration](Reviewing-webhook-deliveries-in-a-business-integration.md)
+
 ## AI Tools
 
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
