@@ -60,6 +60,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Comparing supplier quotes with an AI-assisted purchasing worksheet](Comparing-supplier-quotes-with-AI.md)
+
 - [Reviewing AI meeting recaps in Microsoft Teams](Reviewing-AI-meeting-recaps-in-Microsoft-Teams.md)
 
 - [Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)

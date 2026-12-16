@@ -1,0 +1,26 @@
+{
+  "batch": "aiwiki-2026-12-16-original-01",
+  "operationKey": "aiwiki|sporiyano/aiwiki|2026-12-16|original|1",
+  "articleCount": 1,
+  "review": "Editorial and source checks complete. Recomputed both orders. Checked four related paths, three SVGs and local 390/980 layouts. No independent review or live AI trial.",
+  "articles": [
+    {
+      "title": "Comparing supplier quotes with an AI-assisted purchasing worksheet",
+      "category": "Administration",
+      "slug": "Comparing-supplier-quotes-with-AI",
+      "path": "wiki/Comparing-supplier-quotes-with-AI.md",
+      "wordCount": 3301,
+      "published": "2026-12-16",
+      "subject": "Supplier quotation comparison",
+      "description": "A caterer compares three offers for six hundred cartons.\nThe buyer checks extracted terms and calculates freight and case quantities.\nAn extra ten cartons change which offer costs less.",
+      "topicId": "aiw-comparing-supplier-quotes-with-ai",
+      "sources": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.acquisition.gov/far/13.106-2",
+        "https://www.ftc.gov/business-guidance/resources/scams-your-small-business-guide-business",
+        "https://support.google.com/docs/answer/3540681"
+      ],
+      "countMethod": "Body words excluding headings, tables, quotations, captions, images, inline code, navigation and references."
+    }
+  ]
+}
