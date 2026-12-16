@@ -189,3 +189,7 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 ## Glossary
 
 - [Understanding embeddings and vector similarity](Understanding-embeddings-and-vector-similarity.md)
+
+## Imported Wiki of Ohara topics
+
+The former Wiki of Ohara repository has been merged into AIWiki as a migration source. Browse the [imported topic index](Imported-Wiki-of-Ohara-Topics.md). Imported pages remain drafts until rewritten to this wiki's audience, structure, citation and word-count standards.
