@@ -73,3 +73,5 @@
 - [Business Intelligence: Checking AI-assisted inventory reorder recommendations](Checking-AI-assisted-inventory-reorder-recommendations.md)
 - [HR: Reviewing AI-drafted job descriptions](Reviewing-AI-drafted-job-descriptions.md)
 - [Security: Checking CSV exports for spreadsheet formula injection](Checking-CSV-exports-for-spreadsheet-formula-injection.md)
+
+- [Imported Wiki of Ohara topics](Imported-Wiki-of-Ohara-Topics.md)
