@@ -6,7 +6,7 @@ Imported source files are preserved under `wiki/ohara-migration/` with their ori
 
 Migration rules:
 - AIWiki is the surviving project and publication target.
-- Rewrite each retained article to the AIWiki audience, structure, citation standard and minimum 3,000 qualifying words.
+- Rewrite each retained article to the AIWiki audience, structure, citation standard and 1,000–1,500 qualifying words inclusive when the migration rewrite begins after the current policy update. Preserve already published AIWiki articles unless a substantive revision is independently assigned.
 - Remove content outside AIWiki's small-business AI scope.
 - Merge duplicate and overlapping subjects into the strongest AIWiki article.
 - Preserve useful factual material only after checking current sources.

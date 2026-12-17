@@ -57,4 +57,4 @@
 
 <!-- Mandatory prepublication review: editorial/prose-quality-standard.md and editorial/quality-checklist.md. Remove all editorial placeholders from the published article. -->
 
-<!-- Mandatory minimum: at least 3,000 qualifying words of substantive article body prose. Exclude titles, metadata, references, navigation, standalone URLs, code blocks and editorial notes. Expand relevant explanations and practical examples; never pad. Verify the word count before release. -->
+<!-- Article length for work first drafted or substantively rewritten after the current policy update: 1,000–1,500 qualifying words, inclusive. Count substantive reader-facing prose; exclude titles, metadata, references, navigation, standalone URLs, code blocks and editorial notes. Keep existing published articles and preexisting drafts unchanged unless substantive revision is separately assigned. Never pad or cut mechanically. Verify the final word count before release. -->
