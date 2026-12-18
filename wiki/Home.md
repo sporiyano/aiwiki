@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Using AI to document backup restoration drills](Using-AI-to-document-backup-restoration-drills.md)
+
 - [Limiting AI access to business systems](Limiting-AI-access-to-business-systems.md)
 
 - [Protecting AI customer service from hidden instructions](Protecting-AI-customer-service-from-hidden-instructions.md)
