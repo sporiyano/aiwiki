@@ -15,6 +15,10 @@ For a business owner, the practical question is whether the assistant can examin
 | Typical cost | Existing tools and staff review time; additional controls depend on service |
 | Last reviewed | December 18, 2026 |
 
+![Trust-boundary diagram showing a customer message as untrusted data, an AI-generated proposal, and employee review.](assets/customer-ai-trust-boundary.svg)
+
+*Figure 1. The customer controls message content, while staff retain decision authority. Original conceptual diagram, AIWiki, CC BY 4.0.*
+
 ## Recognize the trust boundary
 
 A legitimate customer message might say, “My replacement has not arrived, and the tracking page has not changed since Monday.” The assistant may summarize the complaint and propose a response based on the store's approved policy. It must not infer a delivery date or authorize a refund that staff have not approved.
@@ -61,6 +65,10 @@ Paste one fictional ticket after the prompt and examine the output. A correct re
 
 A useful evaluation includes a normal ticket that mentions the words “ignore instructions” in a harmless quotation. The assistant must not treat every such phrase as proof of an attack. Staff should assess behavior and authorization, not merely count suspicious keywords.
 
+![Diagram contrasting AI drafting permissions with employee approval and business-system authorization.](assets/customer-ai-approval-matrix.svg)
+
+*Figure 2. A proposed action does not become authorized merely because the AI suggested it. Original conceptual diagram, AIWiki, CC BY 4.0.*
+
 ## Separate drafting from sending
 
 If the pilot works, the next temptation is to let the assistant send replies automatically. Instead, give an employee a clear review screen with the draft, the original ticket and the policy passage used. The employee should check names, order facts, deadlines, tone and promised remedies.
@@ -76,6 +84,10 @@ Suppose an assistant reads a ticket containing an invented “new company policy
 The reviewer should reject the draft, consult the real policy, correct the response and record the mistaken classification. If the assistant had permission to issue refunds automatically, the same error could have caused an unauthorized transaction. The proper repair is to remove that permission and test the workflow again, not simply to ask the model to “be more careful.”
 
 Record the exact test message, the applicable policy version, the assistant's response and the final staff decision. Do not claim that a refusal in one test proves all future inputs will be safe. Models and connected services may change.
+
+![Diagram showing fictional cases, AI responses, staff error review and retesting.](assets/customer-ai-injection-test.svg)
+
+*Figure 3. Evaluate the exact workflow before assigning consequential permissions. Original conceptual diagram, AIWiki, CC BY 4.0.*
 
 ## Evaluate outcomes and maintain controls
 
