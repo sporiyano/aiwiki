@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Protecting AI customer service from hidden instructions](Protecting-AI-customer-service-from-hidden-instructions.md)
+
 - [Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
 
 - [Using fictional customer records to test AI workflows](Using-fictional-customer-records-to-test-AI-workflows.md)
