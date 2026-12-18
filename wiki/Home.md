@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Testing AI-generated website changes safely](Testing-AI-generated-website-changes-safely.md)
+
 - [Preventing AI assistants from mixing customer records](Preventing-AI-assistants-from-mixing-customer-records.md)
 
 - [Using AI to document backup restoration drills](Using-AI-to-document-backup-restoration-drills.md)
