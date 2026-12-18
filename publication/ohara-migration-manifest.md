@@ -26,7 +26,7 @@ Imported: `2026-12-16`
 | `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
 | `articles/ai-agents.md` | `wiki/ohara-migration/articles/ai-agents.md` | imported |
 | `articles/ai-application-secret-boundaries.md` | `wiki/ohara-migration/articles/ai-application-secret-boundaries.md` | imported |
-| `articles/ai-incident-taxonomy.md` | `wiki/ohara-migration/articles/ai-incident-taxonomy.md` | imported |
+| `articles/ai-incident-taxonomy.md` | `wiki/ohara-migration/articles/ai-incident-taxonomy.md` | published |
 | `articles/ai-inference-api-abuse-controls.md` | `wiki/ohara-migration/articles/ai-inference-api-abuse-controls.md` | imported |
 | `articles/ai-threat-modeling.md` | `wiki/ohara-migration/articles/ai-threat-modeling.md` | imported |
 | `articles/ai-training-pipeline.md` | `wiki/ohara-migration/articles/ai-training-pipeline.md` | imported |
@@ -769,3 +769,5 @@ Conversion 2026-12-18: `articles/context-compaction.md` rewritten for small-busi
 Conversion 2026-12-18: imported `articles/agent-sandbox-boundaries.md` rewritten as small-business `wiki/Testing-AI-generated-website-changes-safely.md` with three new diagrams; original source retained.
 
 Conversion 2026-12-18: imported `articles/agent-identity-delegation.md` was rewritten as `wiki/Delegating-AI-assistant-work-between-employees.md` for nontechnical business owners; original source unchanged.
+
+Conversion 2026-12-18: imported `articles/ai-incident-taxonomy.md` rewritten for small businesses as `wiki/Classifying-AI-errors-and-incidents-in-small-businesses.md`; imported source unchanged.
