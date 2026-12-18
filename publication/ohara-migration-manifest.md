@@ -20,7 +20,7 @@ Imported: `2026-12-16`
 | `articles/acme-certificate-renewal.md` | `wiki/ohara-migration/articles/acme-certificate-renewal.md` | imported |
 | `articles/agent-approval-gates.md` | `wiki/ohara-migration/articles/agent-approval-gates.md` | imported |
 | `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | imported |
-| `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | imported |
+| `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | published |
 | `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | published |
 | `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | imported |
 | `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
@@ -761,3 +761,5 @@ Conversion outcome 2026-12-18: `articles/agent-tool-output-injection.md` was rew
 Conversion outcome 2026-12-18: `articles/agent-permission-boundaries.md` was rewritten for small businesses as `wiki/Limiting-AI-access-to-business-systems.md`; source retained unchanged.
 
 Conversion 2026-12-18: `articles/backup-restoration-testing.md` rewritten for nontechnical business operators as `wiki/Using-AI-to-document-backup-restoration-drills.md`; imported file retained unchanged.
+
+Conversion 2026-12-18: `articles/agent-memory-isolation.md` rewritten for small businesses as `wiki/Preventing-AI-assistants-from-mixing-customer-records.md`. Imported source remains unchanged.
