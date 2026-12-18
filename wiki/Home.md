@@ -70,6 +70,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Keeping long AI project summaries accurate](Keeping-AI-project-summaries-accurate.md)
+
 - [Preparing a reliable shift handover with AI](Preparing-reliable-shift-handovers-with-AI.md)
 
 - [Building a vendor renewal calendar with AI](Building-a-vendor-renewal-calendar-with-AI.md)
