@@ -62,6 +62,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Customer Service
 
+- [Preparing private AI-assisted appointment reminders](Preparing-private-AI-assisted-appointment-reminders.md)
+
 - [Setting customer complaint escalation rules before using AI](Setting-customer-complaint-escalation-rules-with-AI.md)
 
 - [Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
