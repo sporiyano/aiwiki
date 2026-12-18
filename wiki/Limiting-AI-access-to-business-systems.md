@@ -26,6 +26,10 @@ Check whether the connected application supports read-only access, scoped permis
 
 NIST's zero trust guidance centers access decisions on specific resources and explicitly evaluated conditions, rather than treating connection to a trusted environment as sufficient authority (Rose et al., 2020). For AI workflows, that means checking who is acting, which record is involved and what operation is requested.
 
+![Four-part diagram of a narrow business AI permission register covering task, read scope, write restriction, and reviewer.](assets/business-ai-permission-register.svg)
+
+*Figure 1. Give each integration a defined business purpose and a named reviewer. Original diagram, AIWiki, CC BY 4.0.*
+
 ## Build a simple permission register
 
 Create one row per connected tool. Include the business reason for access, authorized actions, resource scope, account owner and review date. The following example is fictional; use your applications' documented permission names when configuring real accounts.
@@ -51,6 +55,10 @@ Some providers require an administrator to approve scopes; others allow individu
 
 Retain a record of who approved the connection and when it must be rechecked. Remove old tokens and integrations that are no longer used. An expired pilot should not leave a persistent administrative connection behind.
 
+![Four-stage approval diagram describing AI proposal, exact action details, human decision and system authorization.](assets/business-ai-approval-boundary.svg)
+
+*Figure 2. Approval and permission checks remain outside the model's text. Original diagram, AIWiki, CC BY 4.0.*
+
 ## Require approval for consequential actions
 
 An AI assistant might correctly suggest a refund but still lack authority to issue it. Approval should be tied to the precise action: the customer account, refund amount, reason and destination. If any material field changes after approval, the request must be reviewed again.
@@ -58,6 +66,10 @@ An AI assistant might correctly suggest a refund but still lack authority to iss
 Consider a fictional order. An assistant proposes a $35 refund for a damaged item, and the manager agrees. Before execution, the system must confirm that the intended order still belongs to the customer, the amount remains $35 and the approver is allowed to issue it. Approval of one refund is not permission for the assistant to issue additional refunds.
 
 An approval message inside the AI conversation is not a substitute for the payment system's authorization checks. The system that carries out the side effect should enforce the relevant conditions independently. For higher-risk operations, preserve an audit trail of the proposed action, actual approver, execution result and final record.
+
+![Four-stage test diagram showing permitted read, denied bank change, audit evidence and scope correction.](assets/business-ai-access-test.svg)
+
+*Figure 3. A denial must be enforced by the connected system and checked in the evidence. Original diagram, AIWiki, CC BY 4.0.*
 
 ## Test both permission and denial
 
