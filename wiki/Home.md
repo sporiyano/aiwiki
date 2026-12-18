@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Classifying AI errors and incidents in small businesses](Classifying-AI-errors-and-incidents-in-small-businesses.md)
+
 - [Testing AI-generated website changes safely](Testing-AI-generated-website-changes-safely.md)
 
 - [Preventing AI assistants from mixing customer records](Preventing-AI-assistants-from-mixing-customer-records.md)
