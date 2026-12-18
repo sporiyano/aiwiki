@@ -19,7 +19,7 @@ Imported: `2026-12-16`
 | `ai/rag-and-agents.md` | `wiki/ohara-migration/ai/rag-and-agents.md` | imported |
 | `articles/acme-certificate-renewal.md` | `wiki/ohara-migration/articles/acme-certificate-renewal.md` | imported |
 | `articles/agent-approval-gates.md` | `wiki/ohara-migration/articles/agent-approval-gates.md` | imported |
-| `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | imported |
+| `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | published |
 | `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | published |
 | `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | published |
 | `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | published |
@@ -767,3 +767,5 @@ Conversion 2026-12-18: `articles/agent-memory-isolation.md` rewritten for small 
 Conversion 2026-12-18: `articles/context-compaction.md` rewritten for small-business project handovers as `wiki/Keeping-AI-project-summaries-accurate.md`; imported source preserved.
 
 Conversion 2026-12-18: imported `articles/agent-sandbox-boundaries.md` rewritten as small-business `wiki/Testing-AI-generated-website-changes-safely.md` with three new diagrams; original source retained.
+
+Conversion 2026-12-18: imported `articles/agent-identity-delegation.md` was rewritten as `wiki/Delegating-AI-assistant-work-between-employees.md` for nontechnical business owners; original source unchanged.
