@@ -23,7 +23,7 @@ Imported: `2026-12-16`
 | `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | imported |
 | `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | imported |
 | `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | imported |
-| `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | imported |
+| `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
 | `articles/ai-agents.md` | `wiki/ohara-migration/articles/ai-agents.md` | imported |
 | `articles/ai-application-secret-boundaries.md` | `wiki/ohara-migration/articles/ai-application-secret-boundaries.md` | imported |
 | `articles/ai-incident-taxonomy.md` | `wiki/ohara-migration/articles/ai-incident-taxonomy.md` | imported |
@@ -755,3 +755,5 @@ Imported: `2026-12-16`
 | `tools/README.md` | `wiki/ohara-migration/tools/README.md` | imported |
 | `tools/git.md` | `wiki/ohara-migration/tools/git.md` | imported |
 | `tools/python.md` | `wiki/ohara-migration/tools/python.md` | imported |
+
+Conversion outcome 2026-12-18: `articles/agent-tool-output-injection.md` was rewritten for small businesses as `wiki/Protecting-AI-customer-service-from-hidden-instructions.md`. The imported source stays unchanged. The target is not a byte-for-byte reuse.
