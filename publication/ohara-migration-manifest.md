@@ -22,7 +22,7 @@ Imported: `2026-12-16`
 | `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | imported |
 | `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | published |
 | `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | published |
-| `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | imported |
+| `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | published |
 | `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
 | `articles/ai-agents.md` | `wiki/ohara-migration/articles/ai-agents.md` | imported |
 | `articles/ai-application-secret-boundaries.md` | `wiki/ohara-migration/articles/ai-application-secret-boundaries.md` | imported |
@@ -765,3 +765,5 @@ Conversion 2026-12-18: `articles/backup-restoration-testing.md` rewritten for no
 Conversion 2026-12-18: `articles/agent-memory-isolation.md` rewritten for small businesses as `wiki/Preventing-AI-assistants-from-mixing-customer-records.md`. Imported source remains unchanged.
 
 Conversion 2026-12-18: `articles/context-compaction.md` rewritten for small-business project handovers as `wiki/Keeping-AI-project-summaries-accurate.md`; imported source preserved.
+
+Conversion 2026-12-18: imported `articles/agent-sandbox-boundaries.md` rewritten as small-business `wiki/Testing-AI-generated-website-changes-safely.md` with three new diagrams; original source retained.
