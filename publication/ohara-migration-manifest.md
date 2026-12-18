@@ -21,7 +21,7 @@ Imported: `2026-12-16`
 | `articles/agent-approval-gates.md` | `wiki/ohara-migration/articles/agent-approval-gates.md` | imported |
 | `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | imported |
 | `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | imported |
-| `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | imported |
+| `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | published |
 | `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | imported |
 | `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
 | `articles/ai-agents.md` | `wiki/ohara-migration/articles/ai-agents.md` | imported |
@@ -757,3 +757,5 @@ Imported: `2026-12-16`
 | `tools/python.md` | `wiki/ohara-migration/tools/python.md` | imported |
 
 Conversion outcome 2026-12-18: `articles/agent-tool-output-injection.md` was rewritten for small businesses as `wiki/Protecting-AI-customer-service-from-hidden-instructions.md`. The imported source stays unchanged. The target is not a byte-for-byte reuse.
+
+Conversion outcome 2026-12-18: `articles/agent-permission-boundaries.md` was rewritten for small businesses as `wiki/Limiting-AI-access-to-business-systems.md`; source retained unchanged.
