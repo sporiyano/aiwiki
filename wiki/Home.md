@@ -74,6 +74,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Delegating AI assistant work between employees](Delegating-AI-assistant-work-between-employees.md)
+
 - [Keeping long AI project summaries accurate](Keeping-AI-project-summaries-accurate.md)
 
 - [Preparing a reliable shift handover with AI](Preparing-reliable-shift-handovers-with-AI.md)
