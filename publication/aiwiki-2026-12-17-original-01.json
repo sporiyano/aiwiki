@@ -1,0 +1,25 @@
+{
+  "batch": "aiwiki-2026-12-17-original-01",
+  "operationKey": "aiwiki|sporiyano/aiwiki|2026-12-17|original|1",
+  "articleCount": 1,
+  "review": "Source and editorial review complete; verified both date calculations, four related links, three SVGs via Inkscape at mobile width, Pandoc HTML rendering and alt text. Browser launch unavailable; no live AI trial or independent editorial reviewer claimed.",
+  "articles": [
+    {
+      "title": "Building a vendor renewal calendar with AI",
+      "category": "Administration",
+      "slug": "Building-a-vendor-renewal-calendar-with-AI",
+      "path": "wiki/Building-a-vendor-renewal-calendar-with-AI.md",
+      "wordCount": 1181,
+      "published": "2026-12-17",
+      "subject": "Vendor renewal verification and reminders",
+      "description": "Extract proposed dates from approved vendor agreement excerpts.\nVerify notice deadlines against source documents and record exceptions.\nCreate calendar reminders after human review without delegating renewal authority.",
+      "topicId": "aiw-building-a-vendor-renewal-calendar-with-ai",
+      "sources": [
+        "https://support.google.com/calendar/answer/37242",
+        "https://support.google.com/calendar/answer/72143",
+        "https://doi.org/10.6028/NIST.AI.600-1"
+      ],
+      "countMethod": "Body words excluding headings, tables, quotations, captions, images, navigation and references."
+    }
+  ]
+}
