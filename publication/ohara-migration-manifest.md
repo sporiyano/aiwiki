@@ -36,7 +36,7 @@ Imported: `2026-12-16`
 | `articles/authentication-factors.md` | `wiki/ohara-migration/articles/authentication-factors.md` | imported |
 | `articles/authorization-models.md` | `wiki/ohara-migration/articles/authorization-models.md` | imported |
 | `articles/backup-immutability.md` | `wiki/ohara-migration/articles/backup-immutability.md` | imported |
-| `articles/backup-restoration-testing.md` | `wiki/ohara-migration/articles/backup-restoration-testing.md` | imported |
+| `articles/backup-restoration-testing.md` | `wiki/ohara-migration/articles/backup-restoration-testing.md` | published |
 | `articles/certificate-pinning-tradeoffs.md` | `wiki/ohara-migration/articles/certificate-pinning-tradeoffs.md` | imported |
 | `articles/certificate-revocation.md` | `wiki/ohara-migration/articles/certificate-revocation.md` | imported |
 | `articles/certificate-transparency.md` | `wiki/ohara-migration/articles/certificate-transparency.md` | imported |
@@ -759,3 +759,5 @@ Imported: `2026-12-16`
 Conversion outcome 2026-12-18: `articles/agent-tool-output-injection.md` was rewritten for small businesses as `wiki/Protecting-AI-customer-service-from-hidden-instructions.md`. The imported source stays unchanged. The target is not a byte-for-byte reuse.
 
 Conversion outcome 2026-12-18: `articles/agent-permission-boundaries.md` was rewritten for small businesses as `wiki/Limiting-AI-access-to-business-systems.md`; source retained unchanged.
+
+Conversion 2026-12-18: `articles/backup-restoration-testing.md` rewritten for nontechnical business operators as `wiki/Using-AI-to-document-backup-restoration-drills.md`; imported file retained unchanged.
