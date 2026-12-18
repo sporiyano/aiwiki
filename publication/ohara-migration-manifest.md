@@ -46,7 +46,7 @@ Imported: `2026-12-16`
 | `articles/cloud-shared-responsibility.md` | `wiki/ohara-migration/articles/cloud-shared-responsibility.md` | imported |
 | `articles/container-image-provenance.md` | `wiki/ohara-migration/articles/container-image-provenance.md` | imported |
 | `articles/content-security-policy.md` | `wiki/ohara-migration/articles/content-security-policy.md` | imported |
-| `articles/context-compaction.md` | `wiki/ohara-migration/articles/context-compaction.md` | imported |
+| `articles/context-compaction.md` | `wiki/ohara-migration/articles/context-compaction.md` | published |
 | `articles/context-engineering.md` | `wiki/ohara-migration/articles/context-engineering.md` | imported |
 | `articles/context-provenance.md` | `wiki/ohara-migration/articles/context-provenance.md` | imported |
 | `articles/context-windows.md` | `wiki/ohara-migration/articles/context-windows.md` | imported |
@@ -763,3 +763,5 @@ Conversion outcome 2026-12-18: `articles/agent-permission-boundaries.md` was rew
 Conversion 2026-12-18: `articles/backup-restoration-testing.md` rewritten for nontechnical business operators as `wiki/Using-AI-to-document-backup-restoration-drills.md`; imported file retained unchanged.
 
 Conversion 2026-12-18: `articles/agent-memory-isolation.md` rewritten for small businesses as `wiki/Preventing-AI-assistants-from-mixing-customer-records.md`. Imported source remains unchanged.
+
+Conversion 2026-12-18: `articles/context-compaction.md` rewritten for small-business project handovers as `wiki/Keeping-AI-project-summaries-accurate.md`; imported source preserved.
