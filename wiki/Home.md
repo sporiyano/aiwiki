@@ -52,6 +52,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Customer Service
 
+- [Setting customer complaint escalation rules before using AI](Setting-customer-complaint-escalation-rules-with-AI.md)
+
 - [Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
 
 - [Evaluating AI routing for incoming support tickets](Evaluating-AI-routing-for-incoming-support-tickets.md)
