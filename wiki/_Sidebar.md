@@ -10,6 +10,7 @@
 - [Administration: Building a vendor renewal calendar with AI](Building-a-vendor-renewal-calendar-with-AI.md)
 - [Administration: Comparing supplier quotes with an AI-assisted purchasing worksheet](Comparing-supplier-quotes-with-AI.md)
 - [Administration: Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)
+- [Finance: Rehearsing vendor payment verification calls with AI](Rehearsing-vendor-payment-verification-calls-with-AI.md)
 - [Finance: Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
 - [Business Intelligence: Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)
 - [Automation: Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
