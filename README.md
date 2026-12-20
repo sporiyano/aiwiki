@@ -52,6 +52,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Monitor unexpected certificates for your business domain | [Review certificate issuance](wiki/Monitoring-business-domains-for-unexpected-certificates.md) |
 | Prepare temporary business closure notices | [Draft checked closure messages](wiki/Preparing-temporary-business-closure-messages-with-AI.md) |
 | Trace the source of AI customer policy answers | [Check versioned evidence](wiki/Tracing-source-documents-behind-AI-customer-answers.md) |
+| Protect API keys used by AI services | [Protect credentials in business AI apps](wiki/Protecting-API-keys-in-AI-powered-business-apps.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
