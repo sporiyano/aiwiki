@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Protecting business backups from deletion and ransomware](Protecting-business-backups-from-deletion-and-ransomware.md)
+
 - [Classifying business records before sharing them with AI](Classifying-business-records-before-sharing-with-AI.md)
 
 - [Classifying AI errors and incidents in small businesses](Classifying-AI-errors-and-incidents-in-small-businesses.md)
