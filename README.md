@@ -45,6 +45,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Practice independent supplier payment verification calls | [Rehearse a vendor payment callback](wiki/Rehearsing-vendor-payment-verification-calls-with-AI.md) |
 | Identify invoices that require investigation | [Checking invoice exceptions](wiki/Checking-invoice-exceptions-with-AI.md) |
 | Understand weekly sales figures without accepting incorrect totals | [Checking weekly sales summaries](wiki/Checking-weekly-sales-summaries.md) |
+| Classify business records before using AI | [Classify information for AI use](wiki/Classifying-business-records-before-sharing-with-AI.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
