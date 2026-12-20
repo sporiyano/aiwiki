@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Checking business email authentication before AI-assisted outreach](Checking-business-email-authentication-before-AI-outreach.md)
+
 - [Protecting business backups from deletion and ransomware](Protecting-business-backups-from-deletion-and-ransomware.md)
 
 - [Classifying business records before sharing them with AI](Classifying-business-records-before-sharing-with-AI.md)
