@@ -7,6 +7,7 @@
 - [Security: Protecting business backups from deletion and ransomware](Protecting-business-backups-from-deletion-and-ransomware.md)
 - [Security: Checking business email authentication before AI-assisted outreach](Checking-business-email-authentication-before-AI-outreach.md)
 - [Security: Monitoring business domains for unexpected website certificates](Monitoring-business-domains-for-unexpected-certificates.md)
+- [Security: Protecting API keys in AI-powered business applications](Protecting-API-keys-in-AI-powered-business-apps.md)
 - [Security: Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
 - [Marketing: Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
 - [Sales: Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
