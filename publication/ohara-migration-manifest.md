@@ -25,7 +25,7 @@ Imported: `2026-12-16`
 | `articles/agent-sandbox-boundaries.md` | `wiki/ohara-migration/articles/agent-sandbox-boundaries.md` | published |
 | `articles/agent-tool-output-injection.md` | `wiki/ohara-migration/articles/agent-tool-output-injection.md` | published |
 | `articles/ai-agents.md` | `wiki/ohara-migration/articles/ai-agents.md` | imported |
-| `articles/ai-application-secret-boundaries.md` | `wiki/ohara-migration/articles/ai-application-secret-boundaries.md` | imported |
+| `articles/ai-application-secret-boundaries.md` | `wiki/ohara-migration/articles/ai-application-secret-boundaries.md` | published |
 | `articles/ai-incident-taxonomy.md` | `wiki/ohara-migration/articles/ai-incident-taxonomy.md` | published |
 | `articles/ai-inference-api-abuse-controls.md` | `wiki/ohara-migration/articles/ai-inference-api-abuse-controls.md` | published |
 | `articles/ai-threat-modeling.md` | `wiki/ohara-migration/articles/ai-threat-modeling.md` | imported |
