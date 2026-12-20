@@ -84,6 +84,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Preparing temporary business closure messages with AI](Preparing-temporary-business-closure-messages-with-AI.md)
+
 - [Delegating AI assistant work between employees](Delegating-AI-assistant-work-between-employees.md)
 
 - [Keeping long AI project summaries accurate](Keeping-AI-project-summaries-accurate.md)
