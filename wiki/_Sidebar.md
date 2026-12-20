@@ -3,6 +3,7 @@
 - [Home](Home.md)
 - [Getting Started: Choosing a first AI project for a small business](Choose-your-first-AI-business-pilot.md)
 - [Working with AI: Writing a reusable AI prompt for routine business work](Writing-a-reusable-task-prompt.md)
+- [Security: Classifying business records before sharing them with AI](Classifying-business-records-before-sharing-with-AI.md)
 - [Security: Deciding what business information can enter an AI service](Deciding-what-business-data-to-share-with-AI.md)
 - [Marketing: Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
 - [Sales: Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
