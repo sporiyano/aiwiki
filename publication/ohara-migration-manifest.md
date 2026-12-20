@@ -39,7 +39,7 @@ Imported: `2026-12-16`
 | `articles/backup-restoration-testing.md` | `wiki/ohara-migration/articles/backup-restoration-testing.md` | published |
 | `articles/certificate-pinning-tradeoffs.md` | `wiki/ohara-migration/articles/certificate-pinning-tradeoffs.md` | imported |
 | `articles/certificate-revocation.md` | `wiki/ohara-migration/articles/certificate-revocation.md` | imported |
-| `articles/certificate-transparency.md` | `wiki/ohara-migration/articles/certificate-transparency.md` | imported |
+| `articles/certificate-transparency.md` | `wiki/ohara-migration/articles/certificate-transparency.md` | published |
 | `articles/cisa-known-exploited-vulnerabilities-catalog.md` | `wiki/ohara-migration/articles/cisa-known-exploited-vulnerabilities-catalog.md` | imported |
 | `articles/cloud-iam-policy-evaluation.md` | `wiki/ohara-migration/articles/cloud-iam-policy-evaluation.md` | imported |
 | `articles/cloud-kms-envelope-encryption.md` | `wiki/ohara-migration/articles/cloud-kms-envelope-encryption.md` | imported |
