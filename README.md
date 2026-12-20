@@ -47,6 +47,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Understand weekly sales figures without accepting incorrect totals | [Checking weekly sales summaries](wiki/Checking-weekly-sales-summaries.md) |
 | Classify business records before using AI | [Classify information for AI use](wiki/Classifying-business-records-before-sharing-with-AI.md) |
 | Protect backup copies against unauthorized deletion | [Keep recovery copies protected](wiki/Protecting-business-backups-from-deletion-and-ransomware.md) |
+| Check email domain authentication for AI outreach | [Verify SPF, DKIM and DMARC](wiki/Checking-business-email-authentication-before-AI-outreach.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
