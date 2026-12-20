@@ -17,6 +17,7 @@
 - [Finance: Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
 - [Business Intelligence: Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)
 - [Automation: Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
+- [AI Tools: Setting usage and spending limits for business AI applications](Setting-usage-and-spending-limits-for-business-AI-apps.md)
 - [AI Tools: Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
 - [Social Media: Using AI to respond to real customer reviews without inventing testimonials](Using-AI-to-respond-to-real-customer-reviews.md)
 - [Troubleshooting: Checking factual claims in AI drafts against original sources](Checking-factual-claims-in-AI-drafts.md)
