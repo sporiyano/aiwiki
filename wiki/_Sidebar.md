@@ -11,6 +11,7 @@
 - [Marketing: Using AI to organize small-business competitor research](Using-AI-for-competitor-research.md)
 - [Sales: Drafting sales follow-ups from verified customer notes](Drafting-sales-follow-ups-with-AI.md)
 - [Customer Service: Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
+- [Administration: Preparing temporary business closure messages with AI](Preparing-temporary-business-closure-messages-with-AI.md)
 - [Administration: Building a vendor renewal calendar with AI](Building-a-vendor-renewal-calendar-with-AI.md)
 - [Administration: Comparing supplier quotes with an AI-assisted purchasing worksheet](Comparing-supplier-quotes-with-AI.md)
 - [Administration: Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)
