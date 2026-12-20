@@ -75,6 +75,14 @@ Test the approval mechanism using a nonproduction account or clearly designated 
 
 A further test changes the proposal after approval. The expected result is a blocked action or a new review request. Test whether an ordinary staff account can bypass the gate by calling another available action. If the platform offers several routes to the same destination, check the permissions on each route before expanding the workflow.
 
+## Prevent an approved action from changing before execution
+
+An approval must refer to the exact operation the person reviewed. If a draft email is approved for one customer and the recipient changes afterward, the earlier decision no longer covers the action. The same applies when a proposed refund amount, attachment, account, or destination changes. The application should retain a protected record of the approved proposal and compare those material fields with the operation immediately before execution.
+
+Ask the vendor whether approvals expire and whether a prior decision can be reused. An open-ended “approve similar actions” setting may let one decision authorize work the reviewer never saw. For a modest customer-notification workflow, a single-use approval and a clear timeout are easier to audit. A failed or uncertain send should be reconciled against the actual destination before the system attempts another send.
+
+A useful test begins with a fictional message addressed to a test mailbox. Approve that version, then change its recipient or content before release. Confirm that the send is blocked or requires a new approval. Next, submit the same approved request twice and check that the system does not execute the side effect twice. Keep the observed results and ask the supplier to correct any bypass before the workflow accesses real customer accounts.
+
 ## A shop notification example
 
 Consider a fictional repair shop that sends collection notices when a device is ready. The repair system contains a job number, customer contact details and a status field. The shop has decided that a technician must mark the repair complete before a notice can be prepared. A front desk employee checks the collection instructions and sends the message.
