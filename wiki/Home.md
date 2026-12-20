@@ -226,6 +226,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Industries
 
+- [Reviewing AI-assisted shelf-count variances](Reviewing-AI-assisted-shelf-count-variances.md)
+
 - [Reviewing inventory reorder suggestions with AI](Reviewing-inventory-reorder-suggestions-with-AI.md)
 
 ## Prompts
