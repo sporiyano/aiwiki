@@ -50,6 +50,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Check email domain authentication for AI outreach | [Verify SPF, DKIM and DMARC](wiki/Checking-business-email-authentication-before-AI-outreach.md) |
 | Set usage and spending limits for AI tools | [Control AI app resource use](wiki/Setting-usage-and-spending-limits-for-business-AI-apps.md) |
 | Monitor unexpected certificates for your business domain | [Review certificate issuance](wiki/Monitoring-business-domains-for-unexpected-certificates.md) |
+| Prepare temporary business closure notices | [Draft checked closure messages](wiki/Preparing-temporary-business-closure-messages-with-AI.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
