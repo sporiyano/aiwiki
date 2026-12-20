@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Protecting API keys in AI-powered business applications](Protecting-API-keys-in-AI-powered-business-apps.md)
+
 - [Monitoring business domains for unexpected website certificates](Monitoring-business-domains-for-unexpected-certificates.md)
 
 - [Checking business email authentication before AI-assisted outreach](Checking-business-email-authentication-before-AI-outreach.md)
