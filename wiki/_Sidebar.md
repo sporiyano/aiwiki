@@ -20,6 +20,7 @@
 - [Finance: Rehearsing vendor payment verification calls with AI](Rehearsing-vendor-payment-verification-calls-with-AI.md)
 - [Finance: Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
 - [Business Intelligence: Checking AI-assisted weekly sales summaries against spreadsheet totals](Checking-weekly-sales-summaries.md)
+- [Automation: Choosing between AI agents and simple business workflows](Choosing-between-AI-agents-and-simple-business-workflows.md)
 - [Automation: Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
 - [AI Tools: Setting usage and spending limits for business AI applications](Setting-usage-and-spending-limits-for-business-AI-apps.md)
 - [AI Tools: Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
