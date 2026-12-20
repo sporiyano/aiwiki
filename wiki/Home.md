@@ -140,6 +140,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Automation
 
+- [Choosing between AI agents and simple business workflows](Choosing-between-AI-agents-and-simple-business-workflows.md)
+
 - [Designing human approval gates for routine AI workflows](Approval-gates-for-AI-workflows.md)
 
 - [Verifying webhook deliveries in AI workflows](Verifying-webhook-deliveries-in-AI-workflows.md)
