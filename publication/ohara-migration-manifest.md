@@ -35,7 +35,7 @@ Imported: `2026-12-16`
 | `articles/attack-surface-inventory.md` | `wiki/ohara-migration/articles/attack-surface-inventory.md` | imported |
 | `articles/authentication-factors.md` | `wiki/ohara-migration/articles/authentication-factors.md` | imported |
 | `articles/authorization-models.md` | `wiki/ohara-migration/articles/authorization-models.md` | imported |
-| `articles/backup-immutability.md` | `wiki/ohara-migration/articles/backup-immutability.md` | imported |
+| `articles/backup-immutability.md` | `wiki/ohara-migration/articles/backup-immutability.md` | published |
 | `articles/backup-restoration-testing.md` | `wiki/ohara-migration/articles/backup-restoration-testing.md` | published |
 | `articles/certificate-pinning-tradeoffs.md` | `wiki/ohara-migration/articles/certificate-pinning-tradeoffs.md` | imported |
 | `articles/certificate-revocation.md` | `wiki/ohara-migration/articles/certificate-revocation.md` | imported |
