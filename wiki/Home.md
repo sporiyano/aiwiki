@@ -72,6 +72,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Customer Service
 
+- [Tracing source documents behind AI customer service answers](Tracing-source-documents-behind-AI-customer-answers.md)
+
 - [Preparing private AI-assisted appointment reminders](Preparing-private-AI-assisted-appointment-reminders.md)
 
 - [Setting customer complaint escalation rules before using AI](Setting-customer-complaint-escalation-rules-with-AI.md)
