@@ -98,6 +98,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Finance
 
+- [Rehearsing vendor payment verification calls with AI](Rehearsing-vendor-payment-verification-calls-with-AI.md)
+
 - [Using AI to organize invoice exceptions without authorizing payments](Checking-invoice-exceptions-with-AI.md)
 
 - [Building a weekly cash flow forecast for an AI-assisted business](Building-a-weekly-cash-flow-forecast-for-an-AI-assisted-business.md)
