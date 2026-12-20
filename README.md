@@ -42,6 +42,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Write follow-up messages to prospective customers | [Drafting sales follow-ups](wiki/Drafting-sales-follow-ups-with-AI.md) |
 | Answer common customer questions using company policies | [Drafting customer service answers](wiki/Drafting-customer-service-answers-from-policy.md) |
 | Turn meeting notes into assigned tasks | [Creating an action register](wiki/Turning-meeting-notes-into-action-items.md) |
+| Practice independent supplier payment verification calls | [Rehearse a vendor payment callback](wiki/Rehearsing-vendor-payment-verification-calls-with-AI.md) |
 | Identify invoices that require investigation | [Checking invoice exceptions](wiki/Checking-invoice-exceptions-with-AI.md) |
 | Understand weekly sales figures without accepting incorrect totals | [Checking weekly sales summaries](wiki/Checking-weekly-sales-summaries.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
