@@ -52,7 +52,7 @@ Imported: `2026-12-16`
 | `articles/context-windows.md` | `wiki/ohara-migration/articles/context-windows.md` | imported |
 | `articles/cross-site-request-forgery.md` | `wiki/ohara-migration/articles/cross-site-request-forgery.md` | imported |
 | `articles/cve-and-cvss.md` | `wiki/ohara-migration/articles/cve-and-cvss.md` | imported |
-| `articles/data-classification.md` | `wiki/ohara-migration/articles/data-classification.md` | imported |
+| `articles/data-classification.md` | `wiki/ohara-migration/articles/data-classification.md` | published |
 | `articles/deepseek-r1-model-family.md` | `wiki/ohara-migration/articles/deepseek-r1-model-family.md` | imported |
 | `articles/dependency-pinning.md` | `wiki/ohara-migration/articles/dependency-pinning.md` | imported |
 | `articles/dhcp-lease-lifecycle.md` | `wiki/ohara-migration/articles/dhcp-lease-lifecycle.md` | imported |
