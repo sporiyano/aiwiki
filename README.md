@@ -54,6 +54,7 @@ Choose the task closest to your immediate problem. Each link leads to an existin
 | Trace the source of AI customer policy answers | [Check versioned evidence](wiki/Tracing-source-documents-behind-AI-customer-answers.md) |
 | Protect API keys used by AI services | [Protect credentials in business AI apps](wiki/Protecting-API-keys-in-AI-powered-business-apps.md) |
 | Decide whether a business task needs an AI agent | [Compare fixed workflows with agents](wiki/Choosing-between-AI-agents-and-simple-business-workflows.md) |
+| Reconcile physical shelf counts with a POS report | [Review inventory count differences](wiki/Reviewing-AI-assisted-shelf-count-variances.md) |
 | Establish safe rules for confidential information | [Deciding what business data to share](wiki/Deciding-what-business-data-to-share-with-AI.md) |
 | Automate routine work while retaining human control | [Designing approval gates](wiki/Approval-gates-for-AI-workflows.md) |
 
