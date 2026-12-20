@@ -62,7 +62,7 @@ Imported: `2026-12-16`
 | `articles/dnssec-validation.md` | `wiki/ohara-migration/articles/dnssec-validation.md` | imported |
 | `articles/drone-swarm-safety-boundaries.md` | `wiki/ohara-migration/articles/drone-swarm-safety-boundaries.md` | imported |
 | `articles/dynamic-application-security-testing.md` | `wiki/ohara-migration/articles/dynamic-application-security-testing.md` | imported |
-| `articles/email-authentication-spf-dkim-dmarc.md` | `wiki/ohara-migration/articles/email-authentication-spf-dkim-dmarc.md` | imported |
+| `articles/email-authentication-spf-dkim-dmarc.md` | `wiki/ohara-migration/articles/email-authentication-spf-dkim-dmarc.md` | published |
 | `articles/embeddings.md` | `wiki/ohara-migration/articles/embeddings.md` | imported |
 | `articles/encryption-at-rest.md` | `wiki/ohara-migration/articles/encryption-at-rest.md` | imported |
 | `articles/endpoint-detection-and-response.md` | `wiki/ohara-migration/articles/endpoint-detection-and-response.md` | imported |
