@@ -48,7 +48,7 @@ Imported: `2026-12-16`
 | `articles/content-security-policy.md` | `wiki/ohara-migration/articles/content-security-policy.md` | imported |
 | `articles/context-compaction.md` | `wiki/ohara-migration/articles/context-compaction.md` | published |
 | `articles/context-engineering.md` | `wiki/ohara-migration/articles/context-engineering.md` | imported |
-| `articles/context-provenance.md` | `wiki/ohara-migration/articles/context-provenance.md` | imported |
+| `articles/context-provenance.md` | `wiki/ohara-migration/articles/context-provenance.md` | published |
 | `articles/context-windows.md` | `wiki/ohara-migration/articles/context-windows.md` | imported |
 | `articles/cross-site-request-forgery.md` | `wiki/ohara-migration/articles/cross-site-request-forgery.md` | imported |
 | `articles/cve-and-cvss.md` | `wiki/ohara-migration/articles/cve-and-cvss.md` | imported |
