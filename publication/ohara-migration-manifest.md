@@ -18,7 +18,7 @@ Imported: `2026-12-16`
 | `ai/models.md` | `wiki/ohara-migration/ai/models.md` | imported |
 | `ai/rag-and-agents.md` | `wiki/ohara-migration/ai/rag-and-agents.md` | imported |
 | `articles/acme-certificate-renewal.md` | `wiki/ohara-migration/articles/acme-certificate-renewal.md` | imported |
-| `articles/agent-approval-gates.md` | `wiki/ohara-migration/articles/agent-approval-gates.md` | imported |
+| `articles/agent-approval-gates.md` | `wiki/ohara-migration/articles/agent-approval-gates.md` | merged | <!-- target wiki/Approval-gates-for-AI-workflows.md; verified 2026-12-20 -->
 | `articles/agent-identity-delegation.md` | `wiki/ohara-migration/articles/agent-identity-delegation.md` | published |
 | `articles/agent-memory-isolation.md` | `wiki/ohara-migration/articles/agent-memory-isolation.md` | published |
 | `articles/agent-permission-boundaries.md` | `wiki/ohara-migration/articles/agent-permission-boundaries.md` | published |
