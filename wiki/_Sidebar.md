@@ -14,6 +14,7 @@
 - [Customer Service: Tracing source documents behind AI customer service answers](Tracing-source-documents-behind-AI-customer-answers.md)
 - [Customer Service: Drafting customer service answers from approved policy documents](Drafting-customer-service-answers-from-policy.md)
 - [Administration: Preparing temporary business closure messages with AI](Preparing-temporary-business-closure-messages-with-AI.md)
+- [Administration: Choosing how much business data you can afford to lose](Choosing-how-much-business-data-you-can-afford-to-lose.md)
 - [Administration: Building a vendor renewal calendar with AI](Building-a-vendor-renewal-calendar-with-AI.md)
 - [Administration: Comparing supplier quotes with an AI-assisted purchasing worksheet](Comparing-supplier-quotes-with-AI.md)
 - [Administration: Turning meeting notes into an accountable action register](Turning-meeting-notes-into-action-items.md)

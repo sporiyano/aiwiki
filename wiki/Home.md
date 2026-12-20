@@ -88,6 +88,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Administration
 
+- [Choosing how much business data you can afford to lose](Choosing-how-much-business-data-you-can-afford-to-lose.md)
+
 - [Preparing temporary business closure messages with AI](Preparing-temporary-business-closure-messages-with-AI.md)
 
 - [Delegating AI assistant work between employees](Delegating-AI-assistant-work-between-employees.md)

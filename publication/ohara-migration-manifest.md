@@ -140,7 +140,7 @@ Imported: `2026-12-16`
 | `articles/qwen3-model-family.md` | `wiki/ohara-migration/articles/qwen3-model-family.md` | imported |
 | `articles/rag-citation-grounding.md` | `wiki/ohara-migration/articles/rag-citation-grounding.md` | imported |
 | `articles/rag-security.md` | `wiki/ohara-migration/articles/rag-security.md` | imported |
-| `articles/recovery-point-objective.md` | `wiki/ohara-migration/articles/recovery-point-objective.md` | imported |
+| `articles/recovery-point-objective.md` | `wiki/ohara-migration/articles/recovery-point-objective.md` | published |
 | `articles/reinforcement-learning-from-human-feedback.md` | `wiki/ohara-migration/articles/reinforcement-learning-from-human-feedback.md` | excluded |
 | `articles/retrieval-access-control.md` | `wiki/ohara-migration/articles/retrieval-access-control.md` | merged |
 | `articles/retrieval-augmented-generation.md` | `wiki/ohara-migration/articles/retrieval-augmented-generation.md` | imported |
