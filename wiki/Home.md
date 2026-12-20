@@ -150,6 +150,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## AI Tools
 
+- [Setting usage and spending limits for business AI applications](Setting-usage-and-spending-limits-for-business-AI-apps.md)
+
 - [Auditing data controls before using an AI account for business](Auditing-AI-account-data-controls.md)
 
 - [Comparing AI assistants with a blinded review](Comparing-AI-assistants-with-a-blinded-review.md)
