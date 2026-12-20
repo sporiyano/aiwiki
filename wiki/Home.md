@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Classifying business records before sharing them with AI](Classifying-business-records-before-sharing-with-AI.md)
+
 - [Classifying AI errors and incidents in small businesses](Classifying-AI-errors-and-incidents-in-small-businesses.md)
 
 - [Testing AI-generated website changes safely](Testing-AI-generated-website-changes-safely.md)
