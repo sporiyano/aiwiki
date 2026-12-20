@@ -16,6 +16,8 @@ Practical reference pages for owners, managers and staff. The pages cover AI-ass
 
 ## Security
 
+- [Prioritizing software updates with an AI-assisted advisory register](Prioritizing-software-updates-with-an-AI-assisted-advisory-register.md)
+
 - [Protecting API keys in AI-powered business applications](Protecting-API-keys-in-AI-powered-business-apps.md)
 
 - [Monitoring business domains for unexpected website certificates](Monitoring-business-domains-for-unexpected-certificates.md)

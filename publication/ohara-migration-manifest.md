@@ -126,7 +126,7 @@ Imported: `2026-12-16`
 | `articles/opentelemetry-trace-context.md` | `wiki/ohara-migration/articles/opentelemetry-trace-context.md` | imported |
 | `articles/passkeys-and-webauthn.md` | `wiki/ohara-migration/articles/passkeys-and-webauthn.md` | imported |
 | `articles/password-hashing.md` | `wiki/ohara-migration/articles/password-hashing.md` | imported |
-| `articles/patch-management.md` | `wiki/ohara-migration/articles/patch-management.md` | imported |
+| `articles/patch-management.md` | `wiki/ohara-migration/articles/patch-management.md` | published |
 | `articles/personal-agent-data-boundaries.md` | `wiki/ohara-migration/articles/personal-agent-data-boundaries.md` | imported |
 | `articles/personal-agent-local-permissions.md` | `wiki/ohara-migration/articles/personal-agent-local-permissions.md` | imported |
 | `articles/phi-4-model-family.md` | `wiki/ohara-migration/articles/phi-4-model-family.md` | imported |
