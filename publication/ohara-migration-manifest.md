@@ -78,7 +78,7 @@ Imported: `2026-12-16`
 | `articles/http-request-smuggling-defenses.md` | `wiki/ohara-migration/articles/http-request-smuggling-defenses.md` | imported |
 | `articles/http-security-headers.md` | `wiki/ohara-migration/articles/http-security-headers.md` | imported |
 | `articles/hugging-face-transformers.md` | `wiki/ohara-migration/articles/hugging-face-transformers.md` | imported |
-| `articles/hybrid-search.md` | `wiki/ohara-migration/articles/hybrid-search.md` | imported |
+| `articles/hybrid-search.md` | `wiki/ohara-migration/articles/hybrid-search.md` | merged | <!-- target wiki/Testing-hybrid-search-for-a-business-knowledge-base.md; verified 2026-12-20 -->
 | `articles/incident-containment-decisions.md` | `wiki/ohara-migration/articles/incident-containment-decisions.md` | imported |
 | `articles/incident-evidence-preservation.md` | `wiki/ohara-migration/articles/incident-evidence-preservation.md` | imported |
 | `articles/incident-timeline-reconstruction.md` | `wiki/ohara-migration/articles/incident-timeline-reconstruction.md` | imported |
